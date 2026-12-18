@@ -1,0 +1,3 @@
+{"map": "maps/village_alt", "seed": 863, "objects": 214, "icons": 24, "bridges": 4, "stairs": 4, "terrainVersion": 8}
+Baked native terrain 1280x720 -> /workspace/VeVachGodot/maps/village_alt/terrain.zip
+Ready: /workspace/VeVachGodot/maps/village_alt/layout.json

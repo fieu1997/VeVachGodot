@@ -1,0 +1,8 @@
+{
+  "reference": "reference-map.jpg",
+  "decorations": "decoration-ai.png",
+  "bridges": "bridge-ai.png",
+  "stairs": "stairs-ai.png",
+  "sprites": 32,
+  "method": "Image model creates/cleans transparent atlases; alpha connected components locate each sprite; stable IDs assigned by row/column; terrain rebuilt from recipe, never uses flattened reference as background"
+}

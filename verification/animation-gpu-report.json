@@ -1,0 +1,34 @@
+{
+	"actualGPU": true,
+	"animatedPixelChanges": [
+		{
+			"changedPixels": 12969,
+			"icon": "icon:7"
+		},
+		{
+			"changedPixels": 15058,
+			"icon": "icon:32"
+		},
+		{
+			"changedPixels": 8336,
+			"icon": "icon:25"
+		},
+		{
+			"changedPixels": 1579,
+			"icon": "icon:36"
+		},
+		{
+			"changedPixels": 263,
+			"icon": "icon:12"
+		},
+		{
+			"changedPixels": 267,
+			"icon": "icon:35"
+		}
+	],
+	"failed": 0,
+	"noTerrainRebuild": true,
+	"passed": 19,
+	"pauseFrameEqualityVerified": true,
+	"stationarySupportsVerified": true
+}

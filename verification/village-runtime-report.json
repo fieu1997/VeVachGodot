@@ -1,0 +1,6 @@
+{
+	"checks": "Godot runtime, native terrain, layers, shared textures, modular bridge pixels and physics",
+	"engine": "4.7.2-stable (official)",
+	"failed": 0,
+	"passed": 28
+}

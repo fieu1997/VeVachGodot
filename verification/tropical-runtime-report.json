@@ -1,0 +1,6 @@
+{
+	"checks": "appended IDs, upright vs flat sprites, reuse, bridge cap pixels and raycast, old-map reload",
+	"engine": "4.7.2-stable (official)",
+	"failed": 0,
+	"passed": 19
+}

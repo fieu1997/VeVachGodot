@@ -1,0 +1,5 @@
+{
+	"checks": "actual picker callback, alpha hit testing, grab offset, floor-aware drag, swept erase and undo, map and per-icon animation settings, save/open/export, no terrain rebuild per animation frame",
+	"failed": 0,
+	"passed": 29
+}

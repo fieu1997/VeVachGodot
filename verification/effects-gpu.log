@@ -1,0 +1,14 @@
+Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:360)
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+PASS Actual GPU animation changes pixels for preset 1
+PASS Actual GPU animation changes pixels for preset 2
+PASS Actual GPU animation changes pixels for preset 3
+PASS Actual GPU animation changes pixels for preset 4
+PASS Actual GPU animation changes pixels for preset 5
+PASS Global pause freezes all five effects
+PASS GPU effects never grow nodes or rebuild terrain
+PASS Phone portrait keeps a usable central map canvas
+{"actualGPU":true,"boundedNodesAndTerrainJobs":true,"changedPixels":[1578,1222,935,697,6722],"desktopAndPhonePortrait":true,"failed":0,"passed":8}

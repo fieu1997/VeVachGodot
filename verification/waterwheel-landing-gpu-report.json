@@ -1,0 +1,46 @@
+{
+	"actualGPU": true,
+	"cases": [
+		{
+			"canvasY": 639.231994628906,
+			"case": "water",
+			"flight": 0.6325341796875,
+			"floor": 0,
+			"projectionErrorPixels": 0.00006103515625,
+			"water": true
+		},
+		{
+			"canvasY": 639.430297851562,
+			"case": "erased-patch",
+			"flight": 0.63302734375,
+			"floor": 0,
+			"projectionErrorPixels": 0.0,
+			"water": false
+		},
+		{
+			"canvasY": 639.430297851562,
+			"case": "ground",
+			"flight": 0.63302734375,
+			"floor": 0,
+			"projectionErrorPixels": 0.0,
+			"water": false
+		},
+		{
+			"canvasY": 734.602172851562,
+			"case": "cliff",
+			"flight": 0.7910986328125,
+			"floor": 0,
+			"projectionErrorPixels": 0.0001220703125,
+			"water": false
+		}
+	],
+	"extendedDischarge": true,
+	"failed": 0,
+	"passed": 32,
+	"source": "current terrain height and water textures",
+	"testedSpeeds": [
+		0.5,
+		2,
+		3
+	]
+}

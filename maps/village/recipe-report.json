@@ -1,0 +1,44 @@
+{
+  "seed": 862,
+  "decorations": 211,
+  "uniqueIcons": 24,
+  "bridges": 1,
+  "stairs": 1,
+  "bridgeDetection": "water-mask contiguous row run + bank overlap",
+  "sourceDimensions": [
+    1280,
+    720
+  ],
+  "terrainJSONVersion": 8,
+  "fenceRouting": {
+    "clearance": 12,
+    "before": 32,
+    "kept": 29,
+    "removed": [
+      {
+        "instance": "fences-0122",
+        "point": [
+          290,
+          416
+        ],
+        "reason": "farm-north-entry"
+      },
+      {
+        "instance": "fences-0140",
+        "point": [
+          907,
+          490
+        ],
+        "reason": "road-and-player-clearance"
+      },
+      {
+        "instance": "fences-0141",
+        "point": [
+          972,
+          490
+        ],
+        "reason": "road-and-player-clearance"
+      }
+    ]
+  }
+}

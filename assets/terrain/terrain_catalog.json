@@ -1,0 +1,368 @@
+{
+  "format": "terrain-atlas-materials",
+  "version": 1,
+  "note": "Mỗi chất liệu là một PNG. Sửa ảnh/tên ở đây; giữ đúng kích thước. Xem README.md.",
+  "grass": {
+    "texture": "grass/1.png",
+    "edge": "grass/edge.png",
+    "shadow": "grass/edge-shadow.png",
+    "types": [
+      {
+        "id": 1,
+        "name": "Cỏ 1",
+        "file": "grass/1.png"
+      },
+      {
+        "id": 2,
+        "name": "Cỏ 2",
+        "file": "grass/2.png"
+      },
+      {
+        "id": 3,
+        "name": "Cỏ 3",
+        "file": "grass/3.png"
+      }
+    ],
+    "tints": [
+      {
+        "id": 4,
+        "name": "Cỏ chanh sáng"
+      },
+      {
+        "id": 5,
+        "name": "Cỏ xanh sáng"
+      },
+      {
+        "id": 6,
+        "name": "Cỏ xanh non"
+      },
+      {
+        "id": 1,
+        "name": "Cỏ xanh gốc"
+      },
+      {
+        "id": 7,
+        "name": "Cỏ xanh rêu"
+      },
+      {
+        "id": 8,
+        "name": "Cỏ xanh rừng"
+      },
+      {
+        "id": 2,
+        "name": "Cỏ đậm"
+      },
+      {
+        "id": 9,
+        "name": "Cỏ xanh tối"
+      },
+      {
+        "id": 3,
+        "name": "Cỏ khô"
+      }
+    ]
+  },
+  "ground": [
+    {
+      "id": 0,
+      "name": "Đất đường gốc",
+      "file": "ground/0.png"
+    },
+    {
+      "id": 1,
+      "name": "Cát vàng hạt",
+      "file": "ground/1.png"
+    },
+    {
+      "id": 2,
+      "name": "Cát vàng nhẹ",
+      "file": "ground/2.png"
+    },
+    {
+      "id": 3,
+      "name": "Cát be",
+      "file": "ground/3.png"
+    },
+    {
+      "id": 4,
+      "name": "Cát vàng mịn",
+      "file": "ground/4.png"
+    },
+    {
+      "id": 5,
+      "name": "Đất vàng nâu",
+      "file": "ground/5.png"
+    },
+    {
+      "id": 6,
+      "name": "Đất cam",
+      "file": "ground/6.png"
+    },
+    {
+      "id": 7,
+      "name": "Đất nâu sáng",
+      "file": "ground/7.png"
+    },
+    {
+      "id": 8,
+      "name": "Đất nâu",
+      "file": "ground/8.png"
+    },
+    {
+      "id": 9,
+      "name": "Đất nâu đỏ",
+      "file": "ground/9.png"
+    },
+    {
+      "id": 10,
+      "name": "Đất nâu đậm",
+      "file": "ground/10.png"
+    },
+    {
+      "id": 11,
+      "name": "Đá lát kem",
+      "file": "ground/11.png"
+    },
+    {
+      "id": 12,
+      "name": "Đá lát sáng",
+      "file": "ground/12.png"
+    },
+    {
+      "id": 13,
+      "name": "Đá lát vàng",
+      "file": "ground/13.png"
+    },
+    {
+      "id": 14,
+      "name": "Đá lát xám",
+      "file": "ground/14.png"
+    },
+    {
+      "id": 15,
+      "name": "Đá lát nâu",
+      "file": "ground/15.png"
+    },
+    {
+      "id": 16,
+      "name": "Đá cuội",
+      "file": "ground/16.png"
+    },
+    {
+      "id": 17,
+      "name": "Cát biển vàng mịn",
+      "file": "ground/17.png"
+    },
+    {
+      "id": 18,
+      "name": "Đường làng vàng ấm",
+      "file": "ground/18.png"
+    },
+    {
+      "id": 19,
+      "name": "Nền sân lửa trại",
+      "file": "ground/19.png"
+    },
+    {
+      "id": 20,
+      "name": "Đá lát xám đài cổ",
+      "file": "ground/20.png"
+    },
+    {
+      "id": 21,
+      "name": "Đất 21",
+      "file": "ground/21.png"
+    }
+  ],
+  "ground_special": {
+    "sand": "ground/special/cat-256.png",
+    "brick_top": "ground/special/gach-mat-tren-256.png"
+  },
+  "wall": [
+    {
+      "id": 1,
+      "name": "Đá xám",
+      "file": "wall/1.png"
+    },
+    {
+      "id": 2,
+      "name": "Đá nâu",
+      "file": "wall/2.png"
+    },
+    {
+      "id": 3,
+      "name": "Gạch xám",
+      "file": "wall/3.png"
+    },
+    {
+      "id": 4,
+      "name": "Vách 4",
+      "file": "wall/4.png"
+    }
+  ],
+  "water": {
+    "atlas": {
+      "shore_bank": "water/shore-bank.png",
+      "shore_sea": "water/shore-sea.png",
+      "shore_field": "water/shore-field.png",
+      "waves": "water/waves.png"
+    },
+    "styles": [
+      {
+        "id": 1,
+        "name": "Hồ",
+        "base": 1,
+        "color": "4babb8",
+        "speed": 1.0
+      },
+      {
+        "id": 2,
+        "name": "Hồ gợn",
+        "base": 2,
+        "color": "55b7bf",
+        "speed": 1.0
+      },
+      {
+        "id": 3,
+        "name": "Sông",
+        "base": 3,
+        "color": "42a5c0",
+        "speed": 1.0
+      },
+      {
+        "id": 4,
+        "name": "Sông gợn",
+        "base": 4,
+        "color": "61bacb",
+        "speed": 1.0
+      },
+      {
+        "id": 5,
+        "name": "Biển",
+        "base": 5,
+        "color": "22bfd0",
+        "speed": 1.0
+      },
+      {
+        "id": 6,
+        "name": "Hồ ngọc",
+        "base": 1,
+        "color": "369e82",
+        "speed": 0.65
+      },
+      {
+        "id": 7,
+        "name": "Suối trong",
+        "base": 3,
+        "color": "81d4db",
+        "speed": 1.55
+      },
+      {
+        "id": 8,
+        "name": "Sông phù sa",
+        "base": 4,
+        "color": "a58c60",
+        "speed": 0.8
+      },
+      {
+        "id": 9,
+        "name": "Hồ băng",
+        "base": 2,
+        "color": "9ac9e0",
+        "speed": 0.4
+      },
+      {
+        "id": 10,
+        "name": "Biển sâu",
+        "base": 5,
+        "color": "286491",
+        "speed": 0.75
+      },
+      {
+        "id": 11,
+        "name": "Đầm lầy",
+        "base": 1,
+        "color": "667b45",
+        "speed": 0.35
+      },
+      {
+        "id": 12,
+        "name": "Ghềnh trắng",
+        "base": 4,
+        "color": "a8d7db",
+        "speed": 1.9
+      },
+      {
+        "id": 13,
+        "name": "Biển ngọc bờ cát",
+        "base": 5,
+        "color": "3cc4c2",
+        "speed": 1.15
+      },
+      {
+        "id": 14,
+        "name": "Biển khơi xanh thẫm",
+        "base": 5,
+        "color": "237fa3",
+        "speed": 0.85
+      },
+      {
+        "id": 15,
+        "name": "Sóng bạc ven ghềnh",
+        "base": 4,
+        "color": "82e2e4",
+        "speed": 1.65
+      }
+    ]
+  },
+  "bank": [
+    {
+      "id": 0,
+      "name": "Đất gốc"
+    },
+    {
+      "id": 1,
+      "name": "Đất sẫm"
+    },
+    {
+      "id": 2,
+      "name": "Cát vàng"
+    },
+    {
+      "id": 3,
+      "name": "Đá xám"
+    },
+    {
+      "id": 4,
+      "name": "Đá nâu"
+    },
+    {
+      "id": 5,
+      "name": "Gạch xám"
+    },
+    {
+      "id": 6,
+      "name": "Gạch đỏ"
+    },
+    {
+      "id": 7,
+      "name": "Đá rêu"
+    },
+    {
+      "id": 8,
+      "name": "Bãi cát mềm"
+    },
+    {
+      "id": 9,
+      "name": "Đá viên"
+    },
+    {
+      "id": 10,
+      "name": "Gạch nâu"
+    },
+    {
+      "id": 11,
+      "name": "Gạch đỏ nung"
+    }
+  ]
+}

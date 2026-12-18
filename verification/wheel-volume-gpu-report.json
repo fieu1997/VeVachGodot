@@ -1,0 +1,35 @@
+{
+	"actualGPU": true,
+	"correctTransparentSamples": 8580,
+	"failed": 0,
+	"fourRotationPhasesChecked": true,
+	"frontBounds": [
+		"(201, 287)",
+		"(202, 284)",
+		"(201, 287)",
+		"(202, 284)"
+	],
+	"passed": 15,
+	"pickedRigidPixels": 7710,
+	"rearOffsets": [
+		[
+			53.1593627929688,
+			-14.9882202148438
+		],
+		[
+			53.0994262695312,
+			-15.0865478515625
+		],
+		[
+			53.1454467773438,
+			-15.0159912109375
+		],
+		[
+			53.1929321289062,
+			-15.0475463867188
+		]
+	],
+	"renderedRigidPixels": 7817,
+	"staticForegroundFrameVerified": true,
+	"transparentSamples": 8639
+}

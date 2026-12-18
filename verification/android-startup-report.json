@@ -1,0 +1,17 @@
+{
+  "version": "2.7.1",
+  "emulatorAndroidAPI": 26,
+  "emulatorABI": "x86_64",
+  "phoneHardwareTested": false,
+  "previousMissingPackErrorReproduced": true,
+  "nativeSetupCompleted": true,
+  "nativeMainLoopStarted": true,
+  "noGodotErrorsOrScriptErrors": true,
+  "mapAndMobileUIRendered": true,
+  "canvasGreenPixels": 70119,
+  "upgradePrivateDataRetained": true,
+  "emulatorAndPhoneDexAndPackByteIdentical": true,
+  "passed": 7,
+  "failed": 0,
+  "limitation": "Software emulation; no ARM phone test or full SAF workflow test. First legacy SwiftShader GPU failed on engine shader limits; final GLES3.1 Mesa host renderer works. Shader cache from previous renderer is recompiled."
+}

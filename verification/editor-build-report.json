@@ -1,0 +1,15 @@
+{
+  "version": "2.0.0",
+  "engine": "Godot 4.4.1",
+  "nativeMapVersion": 8,
+  "editor": "GDScript runtime painter, F5",
+  "editorChecksPassed": 61,
+  "editorChecksFailed": 0,
+  "existingRuntimeChecksPassed": 19,
+  "renderedDesktopAndPortrait": true,
+  "paintedBlankMapRendered": true,
+  "androidHardwareTested": false,
+  "newAPKIncluded": false,
+  "savedEditableMapAndExportedCollisionVerified": true,
+  "checkedAtUTC": "2026-10-11T18:12:49.933668+00:00"
+}

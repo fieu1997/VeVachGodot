@@ -1,0 +1,21 @@
+Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:360)
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+PASS Front wheel remains an oblique ellipse at phase 0.0
+PASS Rear ring preserves visible fixed axial depth at phase 0.0
+PASS Front wheel remains an oblique ellipse at phase 4.5
+PASS Rear ring preserves visible fixed axial depth at phase 4.5
+PASS Front wheel remains an oblique ellipse at phase 9.0
+PASS Rear ring preserves visible fixed axial depth at phase 9.0
+PASS Front wheel remains an oblique ellipse at phase 13.5
+PASS Rear ring preserves visible fixed axial depth at phase 13.5
+PASS Spokes actually rotate inside the fixed projection
+PASS Angle does not swing or flatten as the rotor turns
+PASS Wooden surfaces visibly connect the two rings
+PASS Foreground axle, post and support remain pixel-identical while rotor turns
+PASS Actual rendered rear ring, bucket sides and front supports are all selectable
+PASS Transparent gaps remain transparent to icon picking
+PASS Volumetric animation leaves anchor, collider and terrain untouched
+{"actualGPU":true,"correctTransparentSamples":8580,"failed":0,"fourRotationPhasesChecked":true,"frontBounds":["(201, 287)","(202, 284)","(201, 287)","(202, 284)"],"passed":15,"pickedRigidPixels":7710,"rearOffsets":[[53.1593627929688,-14.9882202148438],[53.0983276367188,-15.0858459472656],[53.1454467773438,-15.0159912109375],[53.1929321289062,-15.0475463867188]],"renderedRigidPixels":7817,"staticForegroundFrameVerified":true,"transparentSamples":8639}

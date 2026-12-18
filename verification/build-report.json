@@ -1,0 +1,68 @@
+{
+  "version": "2.6.0",
+  "engine": "Godot 4.4.1",
+  "waterGPUChecksPassed": 29,
+  "landingGPUChecksPassed": 32,
+  "volumeGPUChecksPassed": 15,
+  "landingCases": [
+    {
+      "canvasY": 639.231994628906,
+      "case": "water",
+      "flight": 0.6325341796875,
+      "floor": 0,
+      "projectionErrorPixels": 6.103515625e-05,
+      "water": true
+    },
+    {
+      "canvasY": 639.430297851562,
+      "case": "erased-patch",
+      "flight": 0.63302734375,
+      "floor": 0,
+      "projectionErrorPixels": 0.0,
+      "water": false
+    },
+    {
+      "canvasY": 639.430297851562,
+      "case": "ground",
+      "flight": 0.63302734375,
+      "floor": 0,
+      "projectionErrorPixels": 0.0,
+      "water": false
+    },
+    {
+      "canvasY": 734.602172851562,
+      "case": "cliff",
+      "flight": 0.7910986328125,
+      "floor": 0,
+      "projectionErrorPixels": 0.0001220703125,
+      "water": false
+    }
+  ],
+  "wheelWaterRuntimePassed": 36,
+  "iconOperationRegressionPassed": 29,
+  "otherAnimationGPUChecksPassed": 19,
+  "failed": 0,
+  "freeStreamPixelsAboveFoot": 0,
+  "visibleFootTrajectorySamples": 16,
+  "carriedWaterAnglesTested": [
+    2.2,
+    2.75,
+    3.4,
+    4.0,
+    4.712,
+    5.3,
+    6.2,
+    6.4,
+    6.8
+  ],
+  "discharge": "retain through crest and descent; release near foot; fall to first real terrain/water intersection; ripple on water or splash on ground",
+  "releaseAngleUnwrapped": 7.0,
+  "emptyAngleUnwrapped": 7.35,
+  "actualGPUVideoSeconds": 18,
+  "actualGPUVideoFPS": 12,
+  "cleanLightProjectImportAndStartup": "passed",
+  "allOriginalPNGAssetsUnchanged": true,
+  "androidHardwareTested": false,
+  "newAPKIncluded": false,
+  "checkedAtUTC": "2026-10-12T13:59:21.010860+00:00"
+}

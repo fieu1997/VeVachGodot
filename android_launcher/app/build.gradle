@@ -1,0 +1,19 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'com.atlas.godoteditor'
+ compileSdk 35
+ defaultConfig {
+  applicationId 'com.atlas.godoteditor'
+  minSdk 26
+  targetSdk 35
+  versionCode 271
+  versionName '2.7.1'
+  // Default phone build; optional x86_64 build for Android emulator verification.
+  ndk { abiFilters.addAll((project.findProperty('atlasAbis') ?: 'arm64-v8a,armeabi-v7a').split(',')) }
+ }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+ androidResources { noCompress += ['pck'] }
+ packaging { jniLibs { useLegacyPackaging true } }
+ buildTypes { release { minifyEnabled false } }
+}
+dependencies { implementation 'org.godotengine:godot:4.4.1.stable'; implementation 'androidx.fragment:fragment:1.7.1' }

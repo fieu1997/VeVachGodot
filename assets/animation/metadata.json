@@ -1,0 +1,197 @@
+{
+  "sheet": "assets/animation/machinery.png",
+  "size": [
+    1254,
+    1254
+  ],
+  "sha256": "2081e5aad6f9404497049b1b6f1283941c9313cceeaa625d05432e33ed50890a",
+  "generatedFrom": [
+    "assets/icon/7.png",
+    "assets/icon/32.png"
+  ],
+  "method": "AI reconstructed isolated supports and rotors; GPU-composited from atlas; original numbered icons unchanged",
+  "windmill": {
+    "body_rect": [
+      0,
+      0,
+      627,
+      627
+    ],
+    "rotor_rect": [
+      627,
+      0,
+      627,
+      627
+    ],
+    "canvas": [
+      627,
+      815
+    ],
+    "body_offset": [
+      0,
+      180
+    ],
+    "body_pivot": [
+      336,
+      200
+    ],
+    "rotor_pivot": [
+      315,
+      328
+    ],
+    "anchor": [
+      0.5,
+      0.934
+    ],
+    "period_seconds": 12
+  },
+  "waterwheel": {
+    "body_rect": [
+      0,
+      627,
+      627,
+      627
+    ],
+    "rotor_rect": [
+      627,
+      627,
+      627,
+      627
+    ],
+    "canvas": [
+      627,
+      704
+    ],
+    "body_offset": [
+      0,
+      120
+    ],
+    "body_pivot": [
+      306,
+      185
+    ],
+    "rotor_pivot": [
+      318,
+      294
+    ],
+    "anchor": [
+      0.5,
+      0.908
+    ],
+    "period_seconds": 18,
+    "projection": [
+      0.67,
+      0.035,
+      0.1,
+      0.94
+    ],
+    "water": {
+      "bucketCount": 12,
+      "radius": 245,
+      "pickupAngleRadians": 1.13,
+      "fullAngleRadians": 1.73,
+      "releaseAngleRadians": 7.0,
+      "emptyAngleRadians": 7.35,
+      "gravityPixelsPerSecondSquared": 520,
+      "surfaceCanvasY": 639.232,
+      "parcelModel": "moving bucket origin + tangential velocity * age + vertical gravity * age^2 / 2",
+      "contact": "six footprint samples in the current water raster on the same floor",
+      "simulation": "bounded shader kinematics; no river fluid dynamics or mechanical torque",
+      "pourMouthOffsetCanvas": [
+        -8,
+        4
+      ],
+      "outwardPourVelocityPixelsPerSecond": [
+        -72,
+        20
+      ],
+      "streamHalfWidthPixels": 11,
+      "dischargeLayer": "separate reusable vertical-world-plane Sprite3D; same origin and pixel scale as the rigid icon; never part of rigid picking",
+      "liquidCavityHalfExtents": [
+        13.5,
+        14.2
+      ],
+      "movingHighlights": "advected by emission time; freezes with animation clock",
+      "visibleCarriedSurfaceAxialRange": [
+        0.06,
+        0.78
+      ],
+      "fillCycle": "pickup + positive_mod(angle - pickup, 2*pi); retain through crest and descending side; drain at foot before next pickup",
+      "cycle": "scoop -> carry upward -> retain over crest -> carry downward -> empty near foot",
+      "intakeReferenceCanvasY": 532.74,
+      "landingPolicy": "first intersection with current rendered height/water fields in terrain coordinates; ground and water on actual receiving floor",
+      "impact": "water: expanding surface ripple; land: small damp footprint and upward droplets; no effects before impact",
+      "effectsCanvas": [
+        627,
+        16384
+      ],
+      "maximumFlightSeconds": 8,
+      "boundedQueries": {
+        "recentPours": 20,
+        "firstIntersectionSamples": 32,
+        "intersectionRefinements": 6
+      },
+      "refresh": "rebind texture references and map transform on terrain/layout changes; camera projection reads GPU view matrices"
+    },
+    "frontPivotCanvas": [
+      284,
+      314
+    ],
+    "axialDepthCanvas": [
+      92,
+      -26
+    ],
+    "rearPivotCanvas": [
+      376,
+      288
+    ],
+    "bodyProjection": {
+      "sourcePivot": [
+        306,
+        185
+      ],
+      "plane": [
+        0.88,
+        0.05,
+        0.12,
+        1
+      ],
+      "targetPivotCanvas": [
+        376,
+        288
+      ]
+    },
+    "foregroundFrame": {
+      "post": [
+        [
+          260,
+          320
+        ],
+        [
+          254,
+          624
+        ]
+      ],
+      "postHalfWidth": 20,
+      "beam": [
+        [
+          46,
+          334
+        ],
+        [
+          284,
+          314
+        ]
+      ],
+      "beamHalfWidth": 18,
+      "foot": [
+        228,
+        622,
+        54,
+        18
+      ]
+    },
+    "volumeMethod": "canonical circular rotor rotated before fixed projection; same-angle rear ring; analytic ray intersection with rim and 12 bucket walls; fixed foreground support",
+    "angleReference": "authoring/source/waterwheel-angle-reference.png"
+  }
+}

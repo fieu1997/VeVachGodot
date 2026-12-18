@@ -1,0 +1,47 @@
+{
+  "version": "2.7.1",
+  "effectsRuntimePassed": 22,
+  "effectsGPUChecksPassed": 8,
+  "iconRegressionPassed": 29,
+  "editorRegressionPassed": 61,
+  "actualAPKPackChecksPassed": 10,
+  "android": {
+    "version": "2.7.1",
+    "package": "com.atlas.godoteditor",
+    "minimumAndroid": 8,
+    "minSdk": 26,
+    "ABIs": [
+      "arm64-v8a",
+      "armeabi-v7a"
+    ],
+    "APKBytes": 112001931,
+    "APKSHA256": "88abe841e1c841f6dfa6e7002796f1212078c867d16646edd10a28f06bd7a94d",
+    "packSHA256": "a4646a53d79204a4555c336f4aa0aca7fd01b389b0ba863397141cf9aaf68db1",
+    "signatureVerified": true,
+    "sameSigningCertificateAs270": true,
+    "matchingNativePackVerified": true,
+    "emulatorAndPhoneDexIdentical": true,
+    "embeddedPackResourceURI": "res://editor.pck",
+    "noWebRuntime": true,
+    "androidHardwareTested": false
+  },
+  "androidStartup": {
+    "version": "2.7.1",
+    "emulatorAndroidAPI": 26,
+    "emulatorABI": "x86_64",
+    "phoneHardwareTested": false,
+    "previousMissingPackErrorReproduced": true,
+    "nativeSetupCompleted": true,
+    "nativeMainLoopStarted": true,
+    "noGodotErrorsOrScriptErrors": true,
+    "mapAndMobileUIRendered": true,
+    "canvasGreenPixels": 70119,
+    "upgradePrivateDataRetained": true,
+    "emulatorAndPhoneDexAndPackByteIdentical": true,
+    "passed": 7,
+    "failed": 0,
+    "limitation": "Software emulation; no ARM phone test or full SAF workflow test. First legacy SwiftShader GPU failed on engine shader limits; final GLES3.1 Mesa host renderer works. Shader cache from previous renderer is recompiled."
+  },
+  "failed": 0,
+  "checkedAtUTC": "2026-10-12T16:15:06.354755+00:00"
+}

@@ -1,0 +1,104 @@
+{
+  "seed": 875,
+  "theme": "tropical",
+  "decorations": 173,
+  "usedIconIDs": [
+    4,
+    6,
+    12,
+    13,
+    14,
+    16,
+    17,
+    18,
+    19,
+    20,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "reusedIconIDs": [
+    4,
+    6,
+    12,
+    13,
+    14,
+    16,
+    17,
+    18,
+    19,
+    20,
+    23,
+    24
+  ],
+  "newIconIDs": [
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "bridgeStyle": 5,
+  "paddyTiles": 4,
+  "lotusClusters": 4,
+  "boat": 1,
+  "nativeWaterWheelInlet": true,
+  "nativeJSONVersion": 8,
+  "fenceRouting": {
+    "clearance": 12,
+    "before": 32,
+    "kept": 29,
+    "removed": [
+      {
+        "instance": "tropical-reused-0023",
+        "point": [
+          290,
+          416
+        ],
+        "reason": "farm-north-entry"
+      },
+      {
+        "instance": "tropical-reused-0041",
+        "point": [
+          907,
+          490
+        ],
+        "reason": "road-and-player-clearance"
+      },
+      {
+        "instance": "tropical-reused-0042",
+        "point": [
+          972,
+          490
+        ],
+        "reason": "road-and-player-clearance"
+      }
+    ]
+  }
+}

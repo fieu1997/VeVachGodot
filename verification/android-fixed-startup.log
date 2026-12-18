@@ -1,0 +1,62 @@
+--------- beginning of main
+10-12 16:12:56.837  2871  2871 I zygote64: Late-enabling -Xcheck:jni
+10-12 16:12:56.913  2871  2871 W zygote64: Unexpected CPU variant for X86 using defaults: x86_64
+10-12 16:12:58.229  2871  2871 D GodotActivity: Starting intent Intent { flg=0x10000000 cmp=com.atlas.godoteditor/.MainActivity } with parameters null
+10-12 16:12:58.564  2871  2871 V GodotActivity: Creating new Godot fragment instance.
+10-12 16:12:59.028  2871  2871 V Godot   : OnCreate: GodotFragment{2ef54b1} (724ebddb-6ace-4954-81e2-705fd57b8ac2 id=0x7f070033)
+10-12 16:12:59.029  2871  2871 V Godot   : Initializing Godot plugin registry
+10-12 16:12:59.043  2871  2871 I GodotPluginRegistry: Registering runtime plugin AndroidRuntime
+10-12 16:12:59.044  2871  2871 I GodotPluginRegistry: Registering runtime plugin AtlasFiles
+10-12 16:12:59.091  2871  2871 V Godot   : OnInitNativeLayer: GodotFragment{2ef54b1} (724ebddb-6ace-4954-81e2-705fd57b8ac2 id=0x7f070033)
+10-12 16:12:59.180  2871  2871 V Godot   : Godot native layer initialization completed: true
+10-12 16:13:00.099  2871  2871 V Godot   : Godot native layer setup completed
+10-12 16:13:00.120  2871  2871 V Godot   : OnInitRenderView: GodotFragment{2ef54b1} (724ebddb-6ace-4954-81e2-705fd57b8ac2 id=0x7f070033)
+10-12 16:13:00.361  2871  2871 D Godot   : usesVulkan(): false
+10-12 16:13:00.361  2871  2871 D Godot   : 			renderingDevice: opengl3 (ProjectSettings)
+10-12 16:13:00.361  2871  2871 D Godot   : 			renderer: gl_compatibility (CommandLine)
+10-12 16:13:00.650  2871  2871 V Godot   : OnStart: GodotFragment{2ef54b1} (724ebddb-6ace-4954-81e2-705fd57b8ac2 id=0x7f070033)
+10-12 16:13:00.694  2871  2871 V Godot   : OnResume: GodotFragment{2ef54b1} (724ebddb-6ace-4954-81e2-705fd57b8ac2 id=0x7f070033)
+10-12 16:13:00.745  2871  2897 D OpenGLRenderer: HWUI GL Pipeline
+10-12 16:13:00.784  2871  2871 I Choreographer: Skipped 161 frames!  The application may be doing too much work on its main thread.
+10-12 16:13:00.955  2871  2897 D         : HostConnection::get() New Host Connection established 0x78e672898240, tid 2897
+10-12 16:13:00.974  2871  2897 I OpenGLRenderer: Initialized EGL, version 1.4
+10-12 16:13:00.975  2871  2897 D OpenGLRenderer: Swap behavior 1
+10-12 16:13:00.976  2871  2897 W OpenGLRenderer: Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+10-12 16:13:00.976  2871  2897 D OpenGLRenderer: Swap behavior 0
+10-12 16:13:00.993  2871  2897 D EGL_emulation: eglCreateContext: 0x78e67288dca0: maj 3 min 1 rcv 4
+10-12 16:13:00.999  2871  2897 D EGL_emulation: eglMakeCurrent: 0x78e67288dca0: ver 3 1 (tinfo 0x78e672881680)
+10-12 16:13:01.024  2871  2897 E eglCodecCommon: glUtilsParamSize: unknow param 0x000082da
+10-12 16:13:01.025  2871  2897 E eglCodecCommon: glUtilsParamSize: unknow param 0x000082da
+10-12 16:13:01.070  2871  2896 D         : HostConnection::get() New Host Connection established 0x78e686a39540, tid 2896
+10-12 16:13:01.086  2871  2896 W RegularContextFactory: creating OpenGL ES 3.0 context :
+10-12 16:13:01.098  2871  2896 D EGL_emulation: eglCreateContext: 0x78e686a3d0e0: maj 3 min 1 rcv 4
+10-12 16:13:01.226  2871  2896 D EGL_emulation: eglMakeCurrent: 0x78e686a3d0e0: ver 3 1 (tinfo 0x78e686a0dec0)
+10-12 16:13:01.306  2871  2896 E eglCodecCommon: glUtilsParamSize: unknow param 0x000082da
+10-12 16:13:01.307  2871  2896 E eglCodecCommon: glUtilsParamSize: unknow param 0x000082da
+10-12 16:13:01.318  2871  2896 I godot   : Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org
+10-12 16:13:01.320  2871  2897 D EGL_emulation: eglMakeCurrent: 0x78e67288dca0: ver 3 1 (tinfo 0x78e672881680)
+10-12 16:13:02.289  2871  2896 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008a30
+10-12 16:13:02.291  2871  2896 E eglCodecCommon: glUtilsParamSize: unknow param 0x00008a30
+10-12 16:13:02.295  2871  2896 E eglCodecCommon: glUtilsParamSize: unknow param 0x00009122
+10-12 16:13:02.296  2871  2896 E eglCodecCommon: glUtilsParamSize: unknow param 0x00009122
+10-12 16:13:02.297  2871  2896 E eglCodecCommon: glUtilsParamSize: unknow param 0x00009125
+10-12 16:13:02.302  2871  2896 E eglCodecCommon: glUtilsParamSize: unknow param 0x00009125
+10-12 16:13:02.458  2871  2896 E godot   : WARNING: Failed to load cached shader, recompiling.
+10-12 16:13:02.458  2871  2896 E godot   :    at: _load_from_cache (drivers/gles3/shader_gles3.cpp:618)
+10-12 16:13:04.533  2871  2896 I godot   : OpenGL API OpenGL ES 3.1 (4.5 (Core Profile) Mesa 25.0.7-2+deb13u1) - Compatibility - Using Device: Google (Mesa) - Android Emulator OpenGL ES Translator (llvmpipe (LLVM 19.1.7, 256 bits))
+10-12 16:13:04.552  2871  2896 D         : PlayerBase::PlayerBase()
+10-12 16:13:04.553  2871  2896 D         : TrackPlayerBase::TrackPlayerBase()
+10-12 16:13:04.553  2871  2896 I libOpenSLES: Emulating old channel mask behavior (ignoring positional mask 0x3, using default mask 0x3 based on channel count of 2)
+10-12 16:13:04.581  2871  2896 W AudioTrack: AUDIO_OUTPUT_FLAG_FAST denied by client; transfer 1, track 44100 Hz, output 48000 Hz
+10-12 16:13:04.608  2871  2896 D AudioTrack: Client defaulted notificationFrames to 708 for frameCount 2124
+10-12 16:13:04.629  2871  2896 I godot   : 
+10-12 16:13:05.942  2871  2903 D ProfileInstaller: Installing profile for com.atlas.godoteditor
+10-12 16:13:10.502  2871  2883 I zygote64: Background concurrent copying GC freed 17472(2MB) AllocSpace objects, 0(0B) LOS objects, 65% free, 813KB/2MB, paused 10.022ms total 248.435ms
+10-12 16:13:12.062  2871  2883 I zygote64: Background concurrent copying GC freed 20120(1502KB) AllocSpace objects, 0(0B) LOS objects, 64% free, 831KB/2MB, paused 6.248ms total 79.262ms
+10-12 16:13:12.965  2871  2877 I zygote64: Do partial code cache collection, code=30KB, data=25KB
+10-12 16:13:13.013  2871  2877 I zygote64: After code cache collection, code=30KB, data=25KB
+10-12 16:13:13.013  2871  2877 I zygote64: Increasing code cache capacity to 128KB
+10-12 16:13:13.208  2871  2883 I zygote64: Background concurrent copying GC freed 14400(1277KB) AllocSpace objects, 3(112KB) LOS objects, 60% free, 1022KB/2MB, paused 1.507ms total 172.107ms
+10-12 16:13:14.815  2871  2883 I zygote64: Background concurrent copying GC freed 14781(1519KB) AllocSpace objects, 0(0B) LOS objects, 51% free, 1427KB/2MB, paused 297us total 121.950ms
+10-12 16:13:17.953  2871  2896 V Godot   : OnGodotSetupCompleted
+10-12 16:13:34.585  2871  2896 V Godot   : OnGodotMainLoopStarted

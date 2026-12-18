@@ -1,0 +1,32 @@
+Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org
+
+PASS Scoop begins at the actual waterline
+PASS Bucket is empty before entering the water
+PASS Bucket stays full on the ascending side
+PASS Bucket stays full on the ascending side
+PASS Bucket stays full on the ascending side
+PASS Submerged scoop fills gradually
+PASS Bucket drains while crossing the upper release angle
+PASS Descending empty bucket never drags a full water disk
+PASS Carried water rises with its own bucket
+PASS Wheel and carried water share the same speed/phase
+PASS Successive buckets keep equal rotor spacing
+PASS Released water inherits tangential motion
+PASS Gravity accelerates released water downward
+PASS Water impacts the surface, including slow/fast rotation
+PASS Released water inherits tangential motion
+PASS Gravity accelerates released water downward
+PASS Water impacts the surface, including slow/fast rotation
+PASS Released water inherits tangential motion
+PASS Gravity accelerates released water downward
+PASS Water impacts the surface, including slow/fast rotation
+PASS Existing village wheel detects river under its footprint
+PASS Dry wheel never creates water from grass
+PASS Painting water automatically enables intake
+PASS Wet and dry wheels cannot leak shared material state
+PASS Water on another cliff floor cannot feed the wheel
+PASS Erasing pond automatically removes intake and pours
+PASS Undo restores river contact and water effects
+PASS Global pause freezes the whole water carrying cycle
+PASS Water carrying never alters terrain or stroke history
+{"checks":"fill/carry/drain, tangential release and gravity, impact, real river/dry/floor contacts, painting/erasing/undo, independent wet materials, pause and idle terrain","failed":0,"passed":29}

@@ -1,0 +1,26 @@
+Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:360)
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+PASS Actual GPU animation changes pixels for icon:7
+PASS Animation preserves ground anchor and collider transform
+PASS Actual GPU animation changes pixels for icon:32
+PASS Animation preserves ground anchor and collider transform
+PASS Actual GPU animation changes pixels for icon:25
+PASS Animation preserves ground anchor and collider transform
+PASS Actual GPU animation changes pixels for icon:36
+PASS Animation preserves ground anchor and collider transform
+PASS Actual GPU animation changes pixels for icon:12
+PASS Animation preserves ground anchor and collider transform
+PASS Actual GPU animation changes pixels for icon:35
+PASS Animation preserves ground anchor and collider transform
+PASS Stationary lower support never rotates for icon:7
+PASS Stationary lower support never rotates for icon:32
+PASS Tree trunk stays fixed while crown sways
+PASS GPU animation never rebuilds terrain chunks
+PASS Paused animation has identical rendered frames
+PASS Per-icon disabled rotor remains still as other props animate
+PASS Alpha picking follows actual rendered ground lotus
+GROUND PICK: 484/503
+{"actualGPU":true,"animatedPixelChanges":[{"changedPixels":12969,"icon":"icon:7"},{"changedPixels":13339,"icon":"icon:32"},{"changedPixels":8336,"icon":"icon:25"},{"changedPixels":1579,"icon":"icon:36"},{"changedPixels":263,"icon":"icon:12"},{"changedPixels":267,"icon":"icon:35"}],"failed":0,"noTerrainRebuild":true,"passed":19,"pauseFrameEqualityVerified":true,"stationarySupportsVerified":true}

@@ -1,0 +1,164 @@
+{
+  "passed": 938,
+  "failed": 0,
+  "playerRadius": 12,
+  "onlyFencePlacementsRemoved": true,
+  "otherObjectIDsAndPositionsPreserved": true,
+  "oldVillageTerrainBytesPreserved": true,
+  "tropicalGeometryAndWaterPreserved": true,
+  "intentionalTropicalGroundVariation": true,
+  "maps": [
+    {
+      "map": "village",
+      "beforePlacements": 214,
+      "afterPlacements": 211,
+      "oldRoadComponents": 2,
+      "newRoadComponents": 1,
+      "fences": {
+        "clearance": 12,
+        "before": 32,
+        "kept": 29,
+        "removed": [
+          {
+            "instance": "fences-0122",
+            "point": [
+              290,
+              416
+            ],
+            "reason": "farm-north-entry"
+          },
+          {
+            "instance": "fences-0140",
+            "point": [
+              907,
+              490
+            ],
+            "reason": "road-and-player-clearance"
+          },
+          {
+            "instance": "fences-0141",
+            "point": [
+              972,
+              490
+            ],
+            "reason": "road-and-player-clearance"
+          }
+        ]
+      }
+    },
+    {
+      "map": "village_alt",
+      "beforePlacements": 214,
+      "afterPlacements": 211,
+      "oldRoadComponents": 2,
+      "newRoadComponents": 1,
+      "fences": {
+        "clearance": 12,
+        "before": 32,
+        "kept": 29,
+        "removed": [
+          {
+            "instance": "fences-0122",
+            "point": [
+              290,
+              416
+            ],
+            "reason": "farm-north-entry"
+          },
+          {
+            "instance": "fences-0140",
+            "point": [
+              907,
+              490
+            ],
+            "reason": "road-and-player-clearance"
+          },
+          {
+            "instance": "fences-0141",
+            "point": [
+              972,
+              490
+            ],
+            "reason": "road-and-player-clearance"
+          }
+        ]
+      }
+    },
+    {
+      "map": "tropical_village",
+      "beforePlacements": 176,
+      "afterPlacements": 173,
+      "oldRoadComponents": 2,
+      "newRoadComponents": 1,
+      "fences": {
+        "clearance": 12,
+        "before": 32,
+        "kept": 29,
+        "removed": [
+          {
+            "instance": "tropical-reused-0023",
+            "point": [
+              290,
+              416
+            ],
+            "reason": "farm-north-entry"
+          },
+          {
+            "instance": "tropical-reused-0041",
+            "point": [
+              907,
+              490
+            ],
+            "reason": "road-and-player-clearance"
+          },
+          {
+            "instance": "tropical-reused-0042",
+            "point": [
+              972,
+              490
+            ],
+            "reason": "road-and-player-clearance"
+          }
+        ]
+      }
+    },
+    {
+      "map": "tropical_village_alt",
+      "beforePlacements": 176,
+      "afterPlacements": 173,
+      "oldRoadComponents": 2,
+      "newRoadComponents": 1,
+      "fences": {
+        "clearance": 12,
+        "before": 32,
+        "kept": 29,
+        "removed": [
+          {
+            "instance": "tropical-reused-0023",
+            "point": [
+              290,
+              416
+            ],
+            "reason": "farm-north-entry"
+          },
+          {
+            "instance": "tropical-reused-0041",
+            "point": [
+              907,
+              490
+            ],
+            "reason": "road-and-player-clearance"
+          },
+          {
+            "instance": "tropical-reused-0042",
+            "point": [
+              972,
+              490
+            ],
+            "reason": "road-and-player-clearance"
+          }
+        ]
+      }
+    }
+  ]
+}

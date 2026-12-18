@@ -1,0 +1,20 @@
+{
+	"actualGPU": true,
+	"canopies": [
+		{
+			"canopyPixels": 17635,
+			"passed": true,
+			"tree": "tropical-trees-0116",
+			"visibleRatio": 1.0
+		},
+		{
+			"canopyPixels": 16948,
+			"passed": true,
+			"tree": "tropical-trees-0117",
+			"visibleRatio": 1.0
+		}
+	],
+	"failed": 0,
+	"foregroundDepthKept": true,
+	"passed": 3
+}

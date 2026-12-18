@@ -1,0 +1,13 @@
+Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org
+
+PASS Packed APK keeps exact readable PNG bytes for alpha picking
+PASS Pack contains native catalog and terrain bundle
+PASS Pack retains editable runtime source for mobile game export
+PASS Actual APK resource pack starts the interactive map editor
+PASS Packed mechanical icon remains alpha-selectable
+PASS Packed app places independent effects
+PASS Packed app saves an editable map
+PASS Packed app exports a portable game bundle
+PASS Mobile export from actual pack preserves usable icon PNGs
+PASS Portable game bundle has camera preview and effect runtime
+{"actualAPKResourcePack":true,"androidHardwareTested":false,"failed":0,"passed":10}

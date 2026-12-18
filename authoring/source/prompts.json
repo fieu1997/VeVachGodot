@@ -1,0 +1,42 @@
+{
+  "decoration": {
+    "reference": "reference-map.jpg",
+    "transparent": true,
+    "layout": "six columns, four rows, 24 connected isolated props in catalog order",
+    "prompt": "Reconstruct the supplied village decorations into transparent top-down hand-painted RPG sprites. Match muted olive greens, dark outlines and upper-left light. Include 24 types in catalog order, no terrain or UI, 24px gutters, no labels. Each prop has an alpha silhouette and subtle contact shadow."
+  },
+  "bridge": {
+    "references": [
+      "reference-map.jpg",
+      "bridge-reference.png"
+    ],
+    "transparent": true,
+    "layout": "two by two: short horizontal, long horizontal, short vertical, long vertical",
+    "prompt": "Create reusable wood bridges with gray stone end posts, modest rails, weathered olive-brown timber and muted hand-painted RPG details matching the village reference. Orthographic cardinal alignment, continuous walking deck, no water, ground, text or background. Isolate four sprites with transparent gutters."
+  },
+  "stairs": {
+    "reference": "stairs-reference.png",
+    "transparent": true,
+    "layout": "two by two in original order",
+    "prompt": "Clean the four stone stair sprites while preserving stone colors, cracks, steps, pillars, silhouettes and directions. Remove colored fringe and black matte outside silhouettes. No ground or labels, transparent background, separate quadrants."
+  },
+  "workflow": "Image illustration by model happened once; offline automate_map.py then cuts alpha components, builds stable asset IDs, makes native terrain/model/cache, places instances, composes bridge modules and renders individual layers. Saved prompts are regeneration guides.",
+  "tropicalDecorations": {
+    "references": [
+      "reference-tropical.jpg",
+      "decoration-ai.png"
+    ],
+    "transparent": true,
+    "layout": "4×4, 16 isolated sprite groups; IDs 25–40 in row-major order",
+    "prompt": "Reconstruct Vietnamese RPG village sprites in the reference palette with warm outlines and upper-left light: banyan, bamboo, banana, coconut palm; straw house, tiled temple, brick ceremonial gate, wooden water wheel; straw market, ox cart, overhead rowboat, detached lotus/leaf cluster; flat flooded rice plot, scarecrow, shrine tablet, incense brazier. Exactly 16 slots, full silhouettes, generous transparent gutters, no terrain background, text or UI. Shadows and alpha fringe remain with each sprite.",
+    "extraction": "assign alpha connected components to authored slot centers; group detached lotus leaves; crop opaque bounds plus transparent padding, preserve original RGBA"
+  },
+  "bambooBridge": {
+    "references": [
+      "reference-tropical.jpg",
+      "bridge-ai.png"
+    ],
+    "transparent": true,
+    "prompt": "Single isolated horizontal bamboo footbridge. Overhead hand-painted RPG style, yellow-brown bamboo planks, dark lashed posts and rope ties, modest straight rails. Flat rectangular deck with entry ends perpendicular to horizontal span. No terrain, water, characters or text. Cut left/right caps and repeat middle for variable lengths."
+  }
+}

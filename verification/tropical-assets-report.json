@@ -1,0 +1,13 @@
+{
+  "passed": 638,
+  "failed": 0,
+  "icons": 40,
+  "bridgeStyles": 5,
+  "stairs": 4,
+  "mapsRendered": 2,
+  "layersPerMap": 9,
+  "oldTerrainAndAssetBytesPreserved": true,
+  "offlineBaseRebuildPreservesExtensions": true,
+  "actualRenderer": "Godot Compatibility + Mesa llvmpipe",
+  "androidHardwareRun": false
+}

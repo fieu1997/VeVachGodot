@@ -1,0 +1,22 @@
+Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org
+
+PASS Tropical recipe loads actual native bake
+PASS 40 stable icon IDs, fifth bridge, original stairs
+PASS Every placement has a real Sprite3D
+PASS All appended tropical assets are placed
+PASS Existing rocks, fences, bushes, flowers and supplies reused
+PASS Appended banyan stays upright, anchored at its roots
+PASS Temple ID above 24 stays upright
+PASS Gate sits in front of raised cliff
+PASS Boat is an overhead sprite on water
+PASS Lotus clears water depth
+PASS Paddy tile lies above terrain
+PASS Four independent reusable rice plots
+PASS Instances share textures, unused original props stay unloaded
+PASS Fifth bridge keeps bamboo end-cap pixels
+PASS Water span selects the modular bamboo bridge
+PASS Bridge walk-height above river
+PASS Physics ray lands on bamboo deck
+PASS Old map still loads from the same expanded catalog
+PASS Original projection behavior stays compatible
+{"checks":"appended IDs, upright vs flat sprites, reuse, bridge cap pixels and raycast, old-map reload","engine":"4.4.1-stable (official)","failed":0,"passed":19}

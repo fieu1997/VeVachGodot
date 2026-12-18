@@ -1,0 +1,38 @@
+Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:360)
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+PASS One reusable discharge node extends beyond the rigid sprite canvas
+PASS water: first impact reads the actual receiving material
+PASS water: contact projects onto the real terrain plane
+PASS water: continuous falling water is visible just above impact
+PASS water: water never continues below the receiving surface
+PASS water: impact produces a surface ripple or a ground splash
+PASS Flat-map pour reaches the foot plane rather than the old floating waterline
+PASS Actual ground impact remains synchronized at icon speed 0.5
+PASS Actual ground impact remains synchronized at icon speed 2.0
+PASS Actual ground impact remains synchronized at icon speed 3.0
+PASS Receiving water edits update an unchanged wet wheel material
+PASS erased-patch: first impact reads the actual receiving material
+PASS erased-patch: contact projects onto the real terrain plane
+PASS erased-patch: continuous falling water is visible just above impact
+PASS erased-patch: water never continues below the receiving surface
+PASS erased-patch: impact produces a surface ripple or a ground splash
+PASS Repainting water restores the receiving surface type
+PASS Bank wheel can scoop from adjacent water while pouring onto land
+PASS ground: first impact reads the actual receiving material
+PASS ground: contact projects onto the real terrain plane
+PASS ground: continuous falling water is visible just above impact
+PASS ground: water never continues below the receiving surface
+PASS ground: impact produces a surface ripple or a ground splash
+PASS Raised wheel receives water on its own cliff floor
+PASS cliff: first impact reads the actual receiving material
+PASS cliff: contact projects onto the real terrain plane
+PASS cliff: continuous falling water is visible just above impact
+PASS cliff: water never continues below the receiving surface
+PASS Cliff pour reaches a lower floor outside the original icon bounds
+PASS The extended water trail never expands rigid icon picking
+PASS Pause freezes the extended stream and ground effects
+PASS Extended falling water does not move the icon, grow nodes, or rebuild terrain
+{"actualGPU":true,"cases":[{"canvasY":639.231994628906,"case":"water","flight":0.6325341796875,"floor":0,"projectionErrorPixels":0.00006103515625,"water":true},{"canvasY":639.430297851562,"case":"erased-patch","flight":0.63302734375,"floor":0,"projectionErrorPixels":0.0,"water":false},{"canvasY":639.430297851562,"case":"ground","flight":0.63302734375,"floor":0,"projectionErrorPixels":0.0,"water":false},{"canvasY":734.602172851562,"case":"cliff","flight":0.7910986328125,"floor":0,"projectionErrorPixels":0.0001220703125,"water":false}],"extendedDischarge":true,"failed":0,"passed":32,"source":"current terrain height and water textures","testedSpeeds":[0.5,2,3]}

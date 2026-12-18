@@ -1,0 +1,32 @@
+Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org
+
+PASS Add icon opens numbered asset popup
+PASS Picker contains all reusable icon IDs
+PASS Actual popup callback chooses windmill ID 7
+PASS Tap places the selected icon
+PASS Placed windmill automatically uses moving rotor asset
+PASS Alpha picking selects opaque part of mechanical icon
+PASS Transparent icon margin never captures touch
+PASS Grabbing off-center does not jump icon to the cursor
+PASS Drag preserves grab offset and follows destination cliff floor
+PASS Visual anchor moves onto selected floor
+PASS Undo restores icon position
+PASS Redo restores moved icon floor
+PASS Water wheel uses separate support and rotor automatically
+PASS Erase gesture removes both swept icons
+PASS Undo restores a whole icon erase gesture
+PASS Selected icon stores independent animation settings
+PASS Disabling one icon changes its own shader
+PASS Disabling windmill leaves water wheel running
+PASS Global pause freezes props and terrain water together
+PASS Animated editable map saves
+PASS Open restores paused map and global speed
+PASS Open restores icon-specific settings
+PASS Animation frames never modify terrain or replay brush history
+PASS Malformed animation settings rejected safely
+PASS Animated map exports terrain and separate layout
+PASS Export includes exact reusable animation sheet
+PASS Export includes part pivots and source metadata
+PASS Exported game layout preserves animation options
+PASS Trees, bushes and flowers have reusable gentle sway
+{"checks":"actual picker callback, alpha hit testing, grab offset, floor-aware drag, swept erase and undo, map and per-icon animation settings, save/open/export, no terrain rebuild per animation frame","failed":0,"passed":29}

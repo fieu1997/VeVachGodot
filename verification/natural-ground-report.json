@@ -1,0 +1,45 @@
+{
+  "passed": 34,
+  "failed": 0,
+  "nativeGeometryAndWaterPreserved": true,
+  "existingPathsAndPavingPreserved": true,
+  "deterministic": true,
+  "maps": [
+    {
+      "map": "tropical_village",
+      "exposedFractionOfOriginalGrass": 0.0537,
+      "groundRecipe": {
+        "seed": 875,
+        "rootAndFootTrafficAreas": 42,
+        "broadClearings": 6,
+        "previousGrassNodes": 30585,
+        "exposedEarthNodes": 2325,
+        "exposedFractionOfEligibleGrass": 0.076,
+        "groundGrassPalette": 7,
+        "earthMaterialWeights": [
+          0,
+          7
+        ],
+        "method": "baked native coverage + normalized soil weights; authored grass fringe and shadow reused"
+      }
+    },
+    {
+      "map": "tropical_village_alt",
+      "exposedFractionOfOriginalGrass": 0.0491,
+      "groundRecipe": {
+        "seed": 876,
+        "rootAndFootTrafficAreas": 42,
+        "broadClearings": 6,
+        "previousGrassNodes": 30577,
+        "exposedEarthNodes": 2124,
+        "exposedFractionOfEligibleGrass": 0.0695,
+        "groundGrassPalette": 7,
+        "earthMaterialWeights": [
+          0,
+          7
+        ],
+        "method": "baked native coverage + normalized soil weights; authored grass fringe and shadow reused"
+      }
+    }
+  ]
+}

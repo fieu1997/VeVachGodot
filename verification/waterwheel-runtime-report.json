@@ -1,0 +1,5 @@
+{
+	"checks": "fill/carry/drain, tangential release and gravity, impact, real river/dry/floor contacts, painting/erasing/undo, independent wet materials, pause and idle terrain",
+	"failed": 0,
+	"passed": 36
+}

@@ -1,0 +1,17 @@
+{
+	"actualGPU": true,
+	"bucketSamples": 9,
+	"dryWheelChecked": true,
+	"expectedRibbonSamples": 20,
+	"failed": 0,
+	"freeStreamPixelsAboveFoot": 0,
+	"isolatedFootPixelsAcrossSpeeds": 2084,
+	"passed": 29,
+	"pauseFrameEqualityVerified": true,
+	"readableRibbonSamples": 20,
+	"stationarySupportsVerified": true,
+	"testedFootTrajectorySamples": 16,
+	"villageScaleFootStreamPixels": 21,
+	"visibleFootStreamPixels": 132,
+	"visibleFootTrajectorySamples": 16
+}

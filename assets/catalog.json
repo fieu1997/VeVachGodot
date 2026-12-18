@@ -1,0 +1,1778 @@
+{
+  "version": 1,
+  "icon": [
+    {
+      "id": 1,
+      "file": "assets/icon/1.png",
+      "size": [
+        285,
+        277
+      ],
+      "anchor": [
+        0.5,
+        0.93
+      ],
+      "sourceBox": [
+        36,
+        48,
+        301,
+        305
+      ],
+      "sha256": "34b2928dd8a293dd2de247a1460d4a41d08b68069d0617411a1720abcb3996d1",
+      "name": "Cây tán rộng",
+      "solid": true,
+      "animation": {
+        "kind": "foliage",
+        "speed": 1.0,
+        "enabled": true
+      }
+    },
+    {
+      "id": 2,
+      "file": "assets/icon/2.png",
+      "size": [
+        189,
+        261
+      ],
+      "anchor": [
+        0.5,
+        0.93
+      ],
+      "sourceBox": [
+        340,
+        63,
+        509,
+        304
+      ],
+      "sha256": "26b6b3be65c0cb1e4b233f8ed357ad1a16c70db22601d5409162203df187dc20",
+      "name": "Cây tán hẹp",
+      "solid": true,
+      "animation": {
+        "kind": "foliage",
+        "speed": 1.0,
+        "enabled": true
+      }
+    },
+    {
+      "id": 3,
+      "file": "assets/icon/3.png",
+      "size": [
+        158,
+        214
+      ],
+      "anchor": [
+        0.5,
+        0.93
+      ],
+      "sourceBox": [
+        602,
+        107,
+        740,
+        301
+      ],
+      "sha256": "29a280397a56d65d45133b0db19a2101f330c44e383e8912b89ee8a25c1b1f30",
+      "name": "Cây khô",
+      "solid": true
+    },
+    {
+      "id": 4,
+      "file": "assets/icon/4.png",
+      "size": [
+        128,
+        112
+      ],
+      "anchor": [
+        0.5,
+        0.93
+      ],
+      "sourceBox": [
+        837,
+        205,
+        945,
+        297
+      ],
+      "sha256": "866d18b98908d49378e86c9c09ed0cef69e82c71bbc77632d3be9350a0a454e0",
+      "name": "Bụi cây",
+      "solid": false,
+      "animation": {
+        "kind": "foliage",
+        "speed": 1.0,
+        "enabled": true
+      }
+    },
+    {
+      "id": 5,
+      "file": "assets/icon/5.png",
+      "size": [
+        263,
+        261
+      ],
+      "anchor": [
+        0.5,
+        0.93
+      ],
+      "sourceBox": [
+        1033,
+        63,
+        1276,
+        304
+      ],
+      "sha256": "8fa2827e02146bcffd85a702b31632204b178b3abf31554a95ae03d46d3bb67c",
+      "name": "Nhà mái rơm",
+      "solid": true
+    },
+    {
+      "id": 6,
+      "file": "assets/icon/6.png",
+      "size": [
+        159,
+        160
+      ],
+      "anchor": [
+        0.5,
+        0.93
+      ],
+      "sourceBox": [
+        1333,
+        164,
+        1472,
+        304
+      ],
+      "sha256": "87a62f1678305713d52ac086aa8823557f2214e3475c88e504fd45524f84a088",
+      "name": "Đống rơm",
+      "solid": false
+    },
+    {
+      "id": 7,
+      "file": "assets/icon/7.png",
+      "size": [
+        228,
+        282
+      ],
+      "anchor": [
+        0.5,
+        0.93
+      ],
+      "sourceBox": [
+        53,
+        315,
+        261,
+        577
+      ],
+      "sha256": "e55297a03d2e792c341390d2728a42709978bd4ea49304bb5f1feda5227cf43c",
+      "name": "Cối xay gió",
+      "solid": true,
+      "animation": {
+        "kind": "windmill",
+        "speed": 1.0,
+        "enabled": true,
+        "file": "assets/animation/machinery.png"
+      }
+    },
+    {
+      "id": 8,
+      "file": "assets/icon/8.png",
+      "size": [
+        206,
+        173
+      ],
+      "anchor": [
+        0.5,
+        0.93
+      ],
+      "sourceBox": [
+        320,
+        431,
+        506,
+        584
+      ],
+      "sha256": "a8e0e054a444278b5d5702d076ba26014886f3342a52429b7b0861ac8700cf07",
+      "name": "Quầy mái xanh",
+      "solid": true
+    },
+    {
+      "id": 9,
+      "file": "assets/icon/9.png",
+      "size": [
+        204,
+        180
+      ],
+      "anchor": [
+        0.5,
+        0.93
+      ],
+      "sourceBox": [
+        575,
+        418,
+        759,
+        578
+      ],
+      "sha256": "0315f515915761c1ccd30b73d7cf7042c0764b81067834eaccae8613280384eb",
+      "name": "Xe hàng",
+      "solid": true
+    },
+    {
+      "id": 10,
+      "file": "assets/icon/10.png",
+      "size": [
+        196,
+        208
+      ],
+      "anchor": [
+        0.5,
+        0.93
+      ],
+      "sourceBox": [
+        808,
+        398,
+        984,
+        586
+      ],
+      "sha256": "110576e1aa954f996df2338f8fe6af5c3167715389cc87ece742b0226e8fb3ef",
+      "name": "Cổng đá tròn",
+      "solid": true
+    },
+    {
+      "id": 11,
+      "file": "assets/icon/11.png",
+      "size": [
+        272,
+        287
+      ],
+      "anchor": [
+        0.5,
+        0.93
+      ],
+      "sourceBox": [
+        1042,
+        347,
+        1294,
+        614
+      ],
+      "sha256": "d96df76c45016fbef626ce3caeba8157e30d7132e36fae7ea6bed3466b6a6916",
+      "name": "Bệ rune lớn",
+      "solid": true,
+      "animation": {
+        "kind": "rune",
+        "speed": 1.0,
+        "enabled": true
+      }
+    },
+    {
+      "id": 12,
+      "file": "assets/icon/12.png",
+      "size": [
+        177,
+        151
+      ],
+      "anchor": [
+        0.5,
+        0.93
+      ],
+      "sourceBox": [
+        1342,
+        459,
+        1499,
+        590
+      ],
+      "sha256": "a83508eb34ee3231ad66f7e59531831dc3c20fba31cb3462fecd5a7772ff31fb",
+      "name": "Bệ rune nhỏ",
+      "solid": false,
+      "animation": {
+        "kind": "rune",
+        "speed": 1.0,
+        "enabled": true
+      }
+    },
+    {
+      "id": 13,
+      "file": "assets/icon/13.png",
+      "size": [
+        145,
+        150
+      ],
+      "anchor": [
+        0.5,
+        0.93
+      ],
+      "sourceBox": [
+        74,
+        663,
+        199,
+        793
+      ],
+      "sha256": "5cd6e96ab7af697d3b19673fccf6cc56ebbca3e54b5d0c099481196156faf5d7",
+      "name": "Thùng gỗ",
+      "solid": true
+    },
+    {
+      "id": 14,
+      "file": "assets/icon/14.png",
+      "size": [
+        112,
+        144
+      ],
+      "anchor": [
+        0.5,
+        0.93
+      ],
+      "sourceBox": [
+        361,
+        665,
+        453,
+        789
+      ],
+      "sha256": "22121bb919678a7ffd7f61f29c6f4f86a7b673b1047a4a766784164a6677d2b3",
+      "name": "Thùng rượu",
+      "solid": true
+    },
+    {
+      "id": 15,
+      "file": "assets/icon/15.png",
+      "size": [
+        179,
+        144
+      ],
+      "anchor": [
+        0.5,
+        0.93
+      ],
+      "sourceBox": [
+        568,
+        661,
+        727,
+        785
+      ],
+      "sha256": "3c497345e3e9a7e666bf0f15fea329b1ecc05c85da7d87578bdd1d3a05172f70",
+      "name": "Biển gỗ",
+      "solid": true
+    },
+    {
+      "id": 16,
+      "file": "assets/icon/16.png",
+      "size": [
+        210,
+        185
+      ],
+      "anchor": [
+        0.5,
+        0.93
+      ],
+      "sourceBox": [
+        819,
+        634,
+        1009,
+        799
+      ],
+      "sha256": "f7eae6344695fa7bc8fd80498e3d97adae1fc4d628c592864052907ff7c1d5dc",
+      "name": "Đá lớn",
+      "solid": true
+    },
+    {
+      "id": 17,
+      "file": "assets/icon/17.png",
+      "size": [
+        129,
+        108
+      ],
+      "anchor": [
+        0.5,
+        0.93
+      ],
+      "sourceBox": [
+        1111,
+        700,
+        1220,
+        788
+      ],
+      "sha256": "77837dba82f8368aeadaa4236c8925aef552fe0915406643c0dad3aab045b51a",
+      "name": "Đá nhỏ",
+      "solid": true
+    },
+    {
+      "id": 18,
+      "file": "assets/icon/18.png",
+      "size": [
+        185,
+        139
+      ],
+      "anchor": [
+        0.5,
+        0.93
+      ],
+      "sourceBox": [
+        1311,
+        679,
+        1476,
+        798
+      ],
+      "sha256": "164de7e97b585ea20eefc7649cf1d7e61d601c6df209df9ff8be63ea073e1296",
+      "name": "Đống củi",
+      "solid": true
+    },
+    {
+      "id": 19,
+      "file": "assets/icon/19.png",
+      "size": [
+        278,
+        87
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceBox": [
+        47,
+        876,
+        305,
+        943
+      ],
+      "sha256": "bc0e5a4735c934ecd50e455fe92d634e6be96b1e04903a4125ae4562454c0f6d",
+      "name": "Hàng rào ngang",
+      "solid": false
+    },
+    {
+      "id": 20,
+      "file": "assets/icon/20.png",
+      "size": [
+        137,
+        125
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceBox": [
+        384,
+        856,
+        501,
+        961
+      ],
+      "sha256": "915ae5f4672fd1a4b6f76ff4abf50eb4f290ceac7ba7b5c1e34d3adc1045e6b7",
+      "name": "Hàng rào dọc",
+      "solid": false
+    },
+    {
+      "id": 21,
+      "file": "assets/icon/21.png",
+      "size": [
+        200,
+        147
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceBox": [
+        586,
+        838,
+        766,
+        965
+      ],
+      "sha256": "d0fb7c67da05f4ada56a4a1f04a976a93d9d5afaf9ac478ccfc2450337fd4cfd",
+      "name": "Ô đất trồng",
+      "solid": false
+    },
+    {
+      "id": 22,
+      "file": "assets/icon/22.png",
+      "size": [
+        251,
+        125
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceBox": [
+        824,
+        854,
+        1055,
+        959
+      ],
+      "sha256": "67e8adaae367e7c1141f40d493e779e00b0939ab688567026a8c50eec9cbb757",
+      "name": "Luống hoa tím",
+      "solid": false
+    },
+    {
+      "id": 23,
+      "file": "assets/icon/23.png",
+      "size": [
+        146,
+        130
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceBox": [
+        1139,
+        851,
+        1265,
+        961
+      ],
+      "sha256": "fb6c495a173e6c5af06db9c00ea88928ec872b66c217c956b64df7e2bd78cc5b",
+      "name": "Hoa trắng",
+      "solid": false,
+      "animation": {
+        "kind": "foliage",
+        "speed": 1.0,
+        "enabled": true
+      }
+    },
+    {
+      "id": 24,
+      "file": "assets/icon/24.png",
+      "size": [
+        137,
+        135
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceBox": [
+        1342,
+        846,
+        1459,
+        961
+      ],
+      "sha256": "1c2cc4d5ef9af78fc63429d8068864f1ea53fee4a129b70da6563b7e034e4ae2",
+      "name": "Hoa vàng cam",
+      "solid": false,
+      "animation": {
+        "kind": "foliage",
+        "speed": 1.0,
+        "enabled": true
+      }
+    },
+    {
+      "id": 25,
+      "name": "Cây đa rễ buông",
+      "file": "assets/icon/25.png",
+      "size": [
+        433,
+        332
+      ],
+      "anchor": [
+        0.5,
+        0.94
+      ],
+      "projection": "billboard",
+      "solid": true,
+      "sourceBox": [
+        23,
+        0,
+        456,
+        332
+      ],
+      "sourceSheet": "authoring/source/tropical-decoration-ai.png",
+      "sha256": "0bf6f443cf216de54b762ee8fa5974293a69e9596b2eff62cf47544e4b087735",
+      "animation": {
+        "kind": "foliage",
+        "speed": 1.0,
+        "enabled": true
+      }
+    },
+    {
+      "id": 26,
+      "name": "Bụi tre",
+      "file": "assets/icon/26.png",
+      "size": [
+        257,
+        306
+      ],
+      "anchor": [
+        0.5,
+        0.94
+      ],
+      "projection": "billboard",
+      "solid": false,
+      "sourceBox": [
+        485,
+        2,
+        742,
+        308
+      ],
+      "sourceSheet": "authoring/source/tropical-decoration-ai.png",
+      "sha256": "36fc81e47148b5472131323d750dda8963648f26209c68b215f56fd4ab38d879",
+      "animation": {
+        "kind": "foliage",
+        "speed": 1.0,
+        "enabled": true
+      }
+    },
+    {
+      "id": 27,
+      "name": "Cây chuối",
+      "file": "assets/icon/27.png",
+      "size": [
+        314,
+        311
+      ],
+      "anchor": [
+        0.5,
+        0.94
+      ],
+      "projection": "billboard",
+      "solid": false,
+      "sourceBox": [
+        804,
+        7,
+        1118,
+        318
+      ],
+      "sourceSheet": "authoring/source/tropical-decoration-ai.png",
+      "sha256": "95d2b69f033da68608d0d96cea8dd82857fbb5d22f9fc8a1b56dd64795080c68",
+      "animation": {
+        "kind": "foliage",
+        "speed": 1.0,
+        "enabled": true
+      }
+    },
+    {
+      "id": 28,
+      "name": "Cây dừa",
+      "file": "assets/icon/28.png",
+      "size": [
+        252,
+        315
+      ],
+      "anchor": [
+        0.5,
+        0.94
+      ],
+      "projection": "billboard",
+      "solid": true,
+      "sourceBox": [
+        1211,
+        3,
+        1463,
+        318
+      ],
+      "sourceSheet": "authoring/source/tropical-decoration-ai.png",
+      "sha256": "8a9c5c08cab76bc3bd4a767dc07aee47395ff0325306fa485140f97d4e307517",
+      "animation": {
+        "kind": "foliage",
+        "speed": 1.0,
+        "enabled": true
+      }
+    },
+    {
+      "id": 29,
+      "name": "Nhà mái rạ",
+      "file": "assets/icon/29.png",
+      "size": [
+        366,
+        244
+      ],
+      "anchor": [
+        0.5,
+        0.94
+      ],
+      "projection": "billboard",
+      "solid": true,
+      "sourceBox": [
+        21,
+        320,
+        387,
+        564
+      ],
+      "sourceSheet": "authoring/source/tropical-decoration-ai.png",
+      "sha256": "5a1a53d408c663cb13ccdb00e77654fb23be1d76c884bd5734a4d25ef9542524"
+    },
+    {
+      "id": 30,
+      "name": "Đình mái ngói",
+      "file": "assets/icon/30.png",
+      "size": [
+        391,
+        274
+      ],
+      "anchor": [
+        0.5,
+        0.94
+      ],
+      "projection": "billboard",
+      "solid": true,
+      "sourceBox": [
+        428,
+        291,
+        819,
+        565
+      ],
+      "sourceSheet": "authoring/source/tropical-decoration-ai.png",
+      "sha256": "9ccfb036acd5442b54af8d8db5c3fa8ea9d0d9742eb2f67a373e00fe92750c80"
+    },
+    {
+      "id": 31,
+      "name": "Cổng làng gạch",
+      "file": "assets/icon/31.png",
+      "size": [
+        332,
+        238
+      ],
+      "anchor": [
+        0.5,
+        0.94
+      ],
+      "projection": "billboard",
+      "solid": true,
+      "sourceBox": [
+        837,
+        312,
+        1169,
+        550
+      ],
+      "sourceSheet": "authoring/source/tropical-decoration-ai.png",
+      "sha256": "279b91ab8baffca2495fbee2bb3be90ba99d1e55930ea4f9a124cffc8300a38c"
+    },
+    {
+      "id": 32,
+      "name": "Guồng nước gỗ",
+      "file": "assets/icon/32.png",
+      "size": [
+        276,
+        261
+      ],
+      "anchor": [
+        0.5,
+        0.94
+      ],
+      "projection": "billboard",
+      "solid": true,
+      "sourceBox": [
+        1201,
+        314,
+        1477,
+        575
+      ],
+      "sourceSheet": "authoring/source/tropical-decoration-ai.png",
+      "sha256": "d8a631273a394065f356da5839febbc1a7aa0321a79990e18942107bb32eb353",
+      "animation": {
+        "kind": "waterwheel",
+        "speed": 1.0,
+        "enabled": true,
+        "file": "assets/animation/machinery.png"
+      }
+    },
+    {
+      "id": 33,
+      "name": "Quầy chợ mái rạ",
+      "file": "assets/icon/33.png",
+      "size": [
+        364,
+        223
+      ],
+      "anchor": [
+        0.5,
+        0.94
+      ],
+      "projection": "billboard",
+      "solid": true,
+      "sourceBox": [
+        40,
+        549,
+        404,
+        772
+      ],
+      "sourceSheet": "authoring/source/tropical-decoration-ai.png",
+      "sha256": "fc67ceb9c7a2b43479ab59096358d3b05276ef88a791b32ad15bbc3bf633803b"
+    },
+    {
+      "id": 34,
+      "name": "Xe bò chở rơm",
+      "file": "assets/icon/34.png",
+      "size": [
+        394,
+        214
+      ],
+      "anchor": [
+        0.5,
+        0.94
+      ],
+      "projection": "billboard",
+      "solid": true,
+      "sourceBox": [
+        464,
+        553,
+        858,
+        767
+      ],
+      "sourceSheet": "authoring/source/tropical-decoration-ai.png",
+      "sha256": "acababee0769193264f1c5b1799a7420805372ef30264504c3e61b4c9a1d3fd0"
+    },
+    {
+      "id": 35,
+      "name": "Thuyền gỗ",
+      "file": "assets/icon/35.png",
+      "size": [
+        114,
+        236
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "projection": "ground",
+      "solid": false,
+      "sourceBox": [
+        947,
+        551,
+        1061,
+        787
+      ],
+      "sourceSheet": "authoring/source/tropical-decoration-ai.png",
+      "sha256": "d7e9e04e7945bb914411c9a49af244ea6ced9d673a63f7de79d0258b9f71269d",
+      "animation": {
+        "kind": "boat",
+        "speed": 1.0,
+        "enabled": true
+      }
+    },
+    {
+      "id": 36,
+      "name": "Sen và lá súng",
+      "file": "assets/icon/36.png",
+      "size": [
+        292,
+        222
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "projection": "ground",
+      "solid": false,
+      "sourceBox": [
+        1189,
+        569,
+        1481,
+        791
+      ],
+      "sourceSheet": "authoring/source/tropical-decoration-ai.png",
+      "sha256": "f48f60581354284cc37f6431d155bc653b07d4577ad8bdcd62759b81f5952983",
+      "animation": {
+        "kind": "lotus",
+        "speed": 1.0,
+        "enabled": true
+      }
+    },
+    {
+      "id": 37,
+      "name": "Ô ruộng lúa nước",
+      "file": "assets/icon/37.png",
+      "size": [
+        387,
+        249
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "projection": "ground",
+      "solid": false,
+      "sourceBox": [
+        41,
+        770,
+        428,
+        1019
+      ],
+      "sourceSheet": "authoring/source/tropical-decoration-ai.png",
+      "sha256": "bdd475c3eba492009254acbc17e8d53f26ede775f2fa72d933c935cb9398f191"
+    },
+    {
+      "id": 38,
+      "name": "Bù nhìn nón lá",
+      "file": "assets/icon/38.png",
+      "size": [
+        213,
+        246
+      ],
+      "anchor": [
+        0.5,
+        0.94
+      ],
+      "projection": "billboard",
+      "solid": false,
+      "sourceBox": [
+        514,
+        754,
+        727,
+        1000
+      ],
+      "sourceSheet": "authoring/source/tropical-decoration-ai.png",
+      "sha256": "8e49e52e4c859bcb9ff8e606f6efa0eac93e11d4383ffb1421dcc582695986c2"
+    },
+    {
+      "id": 39,
+      "name": "Bia thờ đá",
+      "file": "assets/icon/39.png",
+      "size": [
+        188,
+        233
+      ],
+      "anchor": [
+        0.5,
+        0.94
+      ],
+      "projection": "billboard",
+      "solid": true,
+      "sourceBox": [
+        912,
+        775,
+        1100,
+        1008
+      ],
+      "sourceSheet": "authoring/source/tropical-decoration-ai.png",
+      "sha256": "6baad22fb4d803e71c0a1a06c6719abfa3a13e47ee377b4e5265d628c8b524e3"
+    },
+    {
+      "id": 40,
+      "name": "Lư hương đồng",
+      "file": "assets/icon/40.png",
+      "size": [
+        192,
+        210
+      ],
+      "anchor": [
+        0.5,
+        0.94
+      ],
+      "projection": "billboard",
+      "solid": true,
+      "sourceBox": [
+        1251,
+        794,
+        1443,
+        1004
+      ],
+      "sourceSheet": "authoring/source/tropical-decoration-ai.png",
+      "sha256": "c7c8cbd06317984ec7db634b43e88fb3d45144eedf5f099ac0d878381adcccbd"
+    },
+    {
+      "id": 41,
+      "name": "Xác tàu cổ mắc cạn",
+      "file": "assets/icon/41.png",
+      "size": [
+        389,
+        274
+      ],
+      "anchor": [
+        0.5,
+        0.52
+      ],
+      "projection": "ground",
+      "solid": true,
+      "sourceBox": [
+        0,
+        0,
+        389,
+        274
+      ],
+      "sha256": "ad3b213aeb0bef3fe67f1bc751731e126c3814bd835c54d470fac752ea3fe684"
+    },
+    {
+      "id": 42,
+      "name": "Xuồng gỗ nghiêng trái",
+      "file": "assets/icon/42.png",
+      "size": [
+        281,
+        206
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "projection": "ground",
+      "solid": true,
+      "sourceBox": [
+        98,
+        104,
+        379,
+        310
+      ],
+      "sha256": "33bd861088903be499a6f2e9ebd9106dbd9b3cc35f8acf98746bdb1a968a20d4"
+    },
+    {
+      "id": 43,
+      "name": "Xuồng gỗ nghiêng phải",
+      "file": "assets/icon/43.png",
+      "size": [
+        282,
+        193
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "projection": "ground",
+      "solid": true,
+      "sourceBox": [
+        50,
+        111,
+        332,
+        304
+      ],
+      "sha256": "ff06324b4cf2ad3af34b389b375e062cc6b80a450ffbfd770edbb9561c03ab32"
+    },
+    {
+      "id": 44,
+      "name": "Cổng làng mái tranh cột đá",
+      "file": "assets/icon/44.png",
+      "size": [
+        627,
+        557
+      ],
+      "anchor": [
+        0.5,
+        0.93
+      ],
+      "projection": "billboard",
+      "solid": false,
+      "sourceBox": [
+        77,
+        105,
+        704,
+        662
+      ],
+      "sha256": "0e6cc96c94c35d0077147cb2f5e5d385e90ab60b5f567c0123f899852addb5e0"
+    },
+    {
+      "id": 45,
+      "name": "Cây bưởi trĩu quả",
+      "file": "assets/icon/45.png",
+      "size": [
+        345,
+        377
+      ],
+      "anchor": [
+        0.5,
+        0.93
+      ],
+      "projection": "billboard",
+      "solid": true,
+      "sourceBox": [
+        44,
+        3,
+        389,
+        380
+      ],
+      "sha256": "3f4f903746259d3347e11979e67997247c1a507e6fc49d3cdc3ba6cdb0f87f2d",
+      "animation": {
+        "kind": "foliage",
+        "speed": 1.0
+      }
+    },
+    {
+      "id": 46,
+      "name": "Cây cổ thụ tán tròn",
+      "file": "assets/icon/46.png",
+      "size": [
+        337,
+        379
+      ],
+      "anchor": [
+        0.5,
+        0.93
+      ],
+      "projection": "billboard",
+      "solid": true,
+      "sourceBox": [
+        30,
+        0,
+        367,
+        379
+      ],
+      "sha256": "79c6ba27921c5cdaa7a6b7de4823aae1660113d6af395d471b415500e5e289ab",
+      "animation": {
+        "kind": "foliage",
+        "speed": 1.0
+      }
+    },
+    {
+      "id": 47,
+      "name": "Cụm ghềnh đá nâu xám",
+      "file": "assets/icon/47.png",
+      "size": [
+        371,
+        325
+      ],
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "projection": "billboard",
+      "solid": true,
+      "sourceBox": [
+        34,
+        51,
+        405,
+        376
+      ],
+      "sha256": "1ac714ef856f7373c4dee6336983c128bc8cde95ac799157f36a03ea77ab74fc"
+    },
+    {
+      "id": 48,
+      "name": "Cụm đá xám vừa ven biển",
+      "file": "assets/icon/48.png",
+      "size": [
+        306,
+        239
+      ],
+      "anchor": [
+        0.5,
+        0.86
+      ],
+      "projection": "billboard",
+      "solid": true,
+      "sourceBox": [
+        67,
+        98,
+        373,
+        337
+      ],
+      "sha256": "19b18248037a1a0d76e040639fff0277e85190488aa52b72ee9f22fcca3f48d2"
+    },
+    {
+      "id": 49,
+      "name": "Thân cây khô phân nhánh (TB-ĐN)",
+      "file": "assets/icon/49.png",
+      "size": [
+        358,
+        242
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "projection": "ground",
+      "solid": true,
+      "sourceBox": [
+        29,
+        86,
+        387,
+        328
+      ],
+      "sha256": "c6419b2cc873da94ed8e2f6d0e0a602774c3fd63d993891b69632eb47e995b8a"
+    },
+    {
+      "id": 50,
+      "name": "Khúc gỗ mục phủ rêu (TB-ĐN)",
+      "file": "assets/icon/50.png",
+      "size": [
+        339,
+        201
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "projection": "ground",
+      "solid": true,
+      "sourceBox": [
+        37,
+        119,
+        376,
+        320
+      ],
+      "sha256": "ba0cde364c406fe90dc906da7a15ad606aaba4a25d456053dd17802f40e78153"
+    },
+    {
+      "id": 51,
+      "name": "Bụi cây xanh ven biển",
+      "file": "assets/icon/51.png",
+      "size": [
+        271,
+        250
+      ],
+      "anchor": [
+        0.5,
+        0.86
+      ],
+      "projection": "billboard",
+      "solid": false,
+      "sourceBox": [
+        68,
+        85,
+        339,
+        335
+      ],
+      "sha256": "2134697341231df05c9d02630d377cedd7f176fd4d49ed3f492ac4e489996bc6",
+      "animation": {
+        "kind": "foliage",
+        "speed": 1.0
+      }
+    },
+    {
+      "id": 52,
+      "name": "Đống lửa trại xếp đá",
+      "file": "assets/icon/52.png",
+      "size": [
+        334,
+        287
+      ],
+      "anchor": [
+        0.5,
+        0.82
+      ],
+      "projection": "billboard",
+      "solid": true,
+      "sourceBox": [
+        40,
+        65,
+        374,
+        352
+      ],
+      "sha256": "0f42037b4b61754fd3a3dc9715bd949d8b6e4f27dd16ed3e2cd8849e06def461"
+    },
+    {
+      "id": 53,
+      "name": "Chậu than gốm đỏ",
+      "file": "assets/icon/53.png",
+      "size": [
+        240,
+        249
+      ],
+      "anchor": [
+        0.5,
+        0.86
+      ],
+      "projection": "billboard",
+      "solid": true,
+      "sourceBox": [
+        83,
+        86,
+        323,
+        335
+      ],
+      "sha256": "9710fbbb0125fdb90c775d3e0864a9e1e7f14bf16e34eb24f5b6b31ed217c96f"
+    },
+    {
+      "id": 54,
+      "name": "Chiếu cói dệt thủ công",
+      "file": "assets/icon/54.png",
+      "size": [
+        96,
+        140
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "projection": "ground",
+      "solid": false,
+      "sourceBox": [
+        0,
+        0,
+        96,
+        140
+      ],
+      "sha256": "8e95875e2aafe53e522335ff25a0b7640aec99b845a903b3381d8d3308001d9d"
+    },
+    {
+      "id": 55,
+      "name": "Đèn lồng ngọc xanh",
+      "file": "assets/icon/55.png",
+      "size": [
+        162,
+        307
+      ],
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "projection": "billboard",
+      "solid": true,
+      "sourceBox": [
+        143,
+        259,
+        305,
+        566
+      ],
+      "sha256": "be5c6609944d17b5fcb1326673587ab3fe1e466a3b7803356619b61b8501aff5"
+    },
+    {
+      "id": 56,
+      "name": "Cụm thùng gỗ & thùng phi",
+      "file": "assets/icon/56.png",
+      "size": [
+        353,
+        282
+      ],
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "projection": "billboard",
+      "solid": true,
+      "sourceBox": [
+        27,
+        67,
+        380,
+        349
+      ],
+      "sha256": "88bbd606400fc1c5cccfbcaa5fea91d12f6c436668b4d8d149d259a1da0768bb"
+    },
+    {
+      "id": 57,
+      "name": "Tảng đá xám lạnh góc cạnh",
+      "file": "assets/icon/57.png",
+      "size": [
+        330,
+        224
+      ],
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "projection": "billboard",
+      "solid": true,
+      "sourceBox": [
+        56,
+        99,
+        386,
+        323
+      ],
+      "sha256": "56706924c55dfe106e5484fc10acc9b2ee169c14e137520e470712e52e7d4c83"
+    },
+    {
+      "id": 58,
+      "name": "Bãi đá cuội dẹt ven sóng",
+      "file": "assets/icon/58.png",
+      "size": [
+        354,
+        157
+      ],
+      "anchor": [
+        0.5,
+        0.55
+      ],
+      "projection": "ground",
+      "solid": true,
+      "sourceBox": [
+        21,
+        134,
+        375,
+        291
+      ],
+      "sha256": "c8e5c9a25ea65b4f07720222366714f08ff613eef543b2814a164e4783ea9fbd"
+    },
+    {
+      "id": 59,
+      "name": "Cành gỗ khô nhỏ (TN-ĐB)",
+      "file": "assets/icon/59.png",
+      "size": [
+        325,
+        185
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "projection": "ground",
+      "solid": true,
+      "sourceBox": [
+        37,
+        130,
+        362,
+        315
+      ],
+      "sha256": "bba55dd8d91188c530938250ac927a92215c363f5c2a9e456349c71533a588f3"
+    },
+    {
+      "id": 60,
+      "name": "Thân cây khô phân nhánh (TN-ĐB)",
+      "file": "assets/icon/60.png",
+      "size": [
+        358,
+        242
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "projection": "ground",
+      "solid": true,
+      "sourceBox": [
+        18,
+        86,
+        376,
+        328
+      ],
+      "sha256": "ae2e80baf1e2068104ec2134cc25c604b960444409baa12066d13ea2a406309d"
+    },
+    {
+      "id": 61,
+      "name": "Khúc gỗ mục phủ rêu (TN-ĐB)",
+      "file": "assets/icon/61.png",
+      "size": [
+        339,
+        201
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "projection": "ground",
+      "solid": true,
+      "sourceBox": [
+        29,
+        119,
+        368,
+        320
+      ],
+      "sha256": "c3039289f3b20793347fe6ca9103c6f5a7aa4026bc59b38087eca6a2dac5e173"
+    },
+    {
+      "id": 62,
+      "name": "Cầu ván gỗ tàu đắm",
+      "file": "assets/icon/62.png",
+      "size": [
+        364,
+        361
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "projection": "ground",
+      "solid": false,
+      "sourceBox": [
+        19,
+        26,
+        383,
+        387
+      ],
+      "sha256": "e45f87348b96cc45c5604c4abf4a23684f89fb97e07107c7b83d67f78ae4ff37"
+    },
+    {
+      "id": 63,
+      "name": "Khối vách đá vôi sáng ven biển",
+      "file": "assets/icon/63.png",
+      "size": [
+        376,
+        378
+      ],
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "projection": "billboard",
+      "solid": true,
+      "sourceBox": [
+        15,
+        14,
+        391,
+        392
+      ],
+      "sha256": "c19426d6b5c689c535a91322a4f7270aae63b1369735bd42c144d9b6d8603fa7"
+    },
+    {
+      "id": 64,
+      "name": "Cụm tảng đá cuội tròn chân vách",
+      "file": "assets/icon/64.png",
+      "size": [
+        364,
+        311
+      ],
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "projection": "billboard",
+      "solid": true,
+      "sourceBox": [
+        25,
+        50,
+        389,
+        361
+      ],
+      "sha256": "92069b25e060337f8480556deeb44dedc06a671cfb4d6d4687629a212ef223b0"
+    },
+    {
+      "id": 65,
+      "name": "Mái chèo & ván thuyền dạt bờ",
+      "file": "assets/icon/65.png",
+      "size": [
+        331,
+        342
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "projection": "ground",
+      "solid": false,
+      "sourceBox": [
+        37,
+        35,
+        368,
+        377
+      ],
+      "sha256": "8ad3ef86150d8c845d94937777c696215b7ec4f08e8887b41c80497edede30ae"
+    },
+    {
+      "id": 66,
+      "name": "Cụm đá rêu dẹt ven đường",
+      "file": "assets/icon/66.png",
+      "size": [
+        287,
+        176
+      ],
+      "anchor": [
+        0.5,
+        0.55
+      ],
+      "projection": "ground",
+      "solid": false,
+      "sourceBox": [
+        63,
+        113,
+        350,
+        289
+      ],
+      "sha256": "75981e00b73a6416cc2653ffb0df41927b32e9a0e0b8049a2142badb18fcbd74"
+    }
+  ],
+  "bridge": [
+    {
+      "id": 1,
+      "file": "assets/bridge/1.png",
+      "size": [
+        423,
+        344
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceBox": [
+        92,
+        112,
+        495,
+        436
+      ],
+      "sha256": "d10513a0d5f2f383b7c872ffe4be5a1acb9349ff210c229c7a03aacd1e3a9327",
+      "name": "bridge 1",
+      "orientation": "horizontal",
+      "parts": {
+        "left": "assets/bridge/parts/1/left.png",
+        "middle": "assets/bridge/parts/1/middle.png",
+        "right": "assets/bridge/parts/1/right.png"
+      }
+    },
+    {
+      "id": 2,
+      "file": "assets/bridge/2.png",
+      "size": [
+        577,
+        344
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceBox": [
+        616,
+        112,
+        1173,
+        436
+      ],
+      "sha256": "d2c54c837dde66eaa44aaeb34ef738807812b50db8e3f87441000752111aa2de",
+      "name": "bridge 2",
+      "orientation": "horizontal",
+      "parts": {
+        "left": "assets/bridge/parts/2/left.png",
+        "middle": "assets/bridge/parts/2/middle.png",
+        "right": "assets/bridge/parts/2/right.png"
+      }
+    },
+    {
+      "id": 3,
+      "file": "assets/bridge/3.png",
+      "size": [
+        272,
+        551
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceBox": [
+        171,
+        566,
+        423,
+        1097
+      ],
+      "sha256": "171a69a23aed22d275c26ae8310c0ffbe553086cf0eca77dbc9026c2fa487f52",
+      "name": "bridge 3",
+      "orientation": "vertical",
+      "parts": {
+        "left": "assets/bridge/parts/3/left.png",
+        "middle": "assets/bridge/parts/3/middle.png",
+        "right": "assets/bridge/parts/3/right.png"
+      }
+    },
+    {
+      "id": 4,
+      "file": "assets/bridge/4.png",
+      "size": [
+        275,
+        654
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceBox": [
+        788,
+        532,
+        1043,
+        1166
+      ],
+      "sha256": "e956f4880cbfd5d1a25899b1a9642b3a3a5f33c2923cb75710bfaa7bec43a883",
+      "name": "bridge 4",
+      "orientation": "vertical",
+      "parts": {
+        "left": "assets/bridge/parts/4/left.png",
+        "middle": "assets/bridge/parts/4/middle.png",
+        "right": "assets/bridge/parts/4/right.png"
+      }
+    },
+    {
+      "id": 5,
+      "name": "Cầu tre buộc dây",
+      "file": "assets/bridge/5.png",
+      "size": [
+        1922,
+        440
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "orientation": "horizontal",
+      "parts": {
+        "left": "assets/bridge/parts/5/left.png",
+        "middle": "assets/bridge/parts/5/middle.png",
+        "right": "assets/bridge/parts/5/right.png"
+      },
+      "sourceBox": [
+        107,
+        155,
+        2009,
+        575
+      ],
+      "sha256": "d31886f470b6e5b3bf2b6ba1449e914de714264860d731e0aa00bc49e4fabb58"
+    }
+  ],
+  "stairs": [
+    {
+      "id": 1,
+      "file": "assets/stairs/1.png",
+      "size": [
+        526,
+        510
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceBox": [
+        85,
+        112,
+        591,
+        602
+      ],
+      "sha256": "7f58fd64262a8051f2793d96056f2e361ab527364de5bd6e73998b78b89f781e",
+      "name": "stairs 1",
+      "orientation": "front"
+    },
+    {
+      "id": 2,
+      "file": "assets/stairs/2.png",
+      "size": [
+        524,
+        404
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceBox": [
+        689,
+        188,
+        1193,
+        572
+      ],
+      "sha256": "59cd6ef9df46327f5470ffef6920218a29b698a83143c419b5503a25da184f78",
+      "name": "stairs 2",
+      "orientation": "front"
+    },
+    {
+      "id": 3,
+      "file": "assets/stairs/3.png",
+      "size": [
+        422,
+        577
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceBox": [
+        88,
+        643,
+        490,
+        1200
+      ],
+      "sha256": "1bb0e422cab5c746b849adf20715ae6bd5934f3967a4cdd366d59b6701454ebd",
+      "name": "stairs 3",
+      "orientation": "diagonal_left"
+    },
+    {
+      "id": 4,
+      "file": "assets/stairs/4.png",
+      "size": [
+        422,
+        579
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceBox": [
+        766,
+        641,
+        1168,
+        1200
+      ],
+      "sha256": "5126a90fa18344e9f52fe880a5e6045253f5f6d2951f92452e0122796782e2b8",
+      "name": "stairs 4",
+      "orientation": "diagonal_right"
+    },
+    {
+      "id": 5,
+      "name": "Bậc thang đá cổ rêu phong",
+      "file": "assets/stairs/5.png",
+      "size": [
+        384,
+        360
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "orientation": "front",
+      "sourceBox": [
+        8,
+        28,
+        392,
+        388
+      ],
+      "sha256": "f7bd8144c837839663c0429fdcbdec610b4c45ae1591bf570922a378a2e2b067"
+    }
+  ],
+  "imageOrigin": "AI reconstruction of user reference; not pixel-exact extraction from flattened JPEG"
+}

@@ -1,0 +1,12 @@
+# Godot 4+ cache
+.godot/
+.import/
+
+# Build outputs (uploaded separately in GitHub Releases)
+*.apk
+
+# Python & temporary files
+__pycache__/
+*.pyc
+*.tmp
+.nomedia

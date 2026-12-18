@@ -1,0 +1,2055 @@
+{
+  "version": 1,
+  "seed": 875,
+  "size": [
+    1280,
+    720
+  ],
+  "terrain": "terrain.zip",
+  "catalog": "../../assets/catalog.json",
+  "height_scale": 2.0,
+  "objects": [
+    {
+      "instance": "tropical-reused-0001",
+      "asset": "icon:12",
+      "point": [
+        1080,
+        449
+      ],
+      "floor": 0,
+      "width": 58,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-reused-0002",
+      "asset": "icon:13",
+      "point": [
+        1133,
+        465
+      ],
+      "floor": 0,
+      "width": 36,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-reused-0003",
+      "asset": "icon:14",
+      "point": [
+        1181,
+        464
+      ],
+      "floor": 0,
+      "width": 23,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-reused-0004",
+      "asset": "icon:13",
+      "point": [
+        1123,
+        579
+      ],
+      "floor": 0,
+      "width": 31,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-reused-0005",
+      "asset": "icon:14",
+      "point": [
+        1128,
+        602
+      ],
+      "floor": 0,
+      "width": 22,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-reused-0006",
+      "asset": "icon:6",
+      "point": [
+        774,
+        467
+      ],
+      "floor": 0,
+      "width": 47,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-reused-0007",
+      "asset": "icon:6",
+      "point": [
+        1126,
+        223
+      ],
+      "floor": 0,
+      "width": 44,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-reused-0008",
+      "asset": "icon:6",
+      "point": [
+        1163,
+        553
+      ],
+      "floor": 0,
+      "width": 36,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-reused-0009",
+      "asset": "icon:16",
+      "point": [
+        552,
+        505
+      ],
+      "floor": 0,
+      "width": 50,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-reused-0010",
+      "asset": "icon:16",
+      "point": [
+        476,
+        228
+      ],
+      "floor": 0,
+      "width": 45,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-reused-0011",
+      "asset": "icon:17",
+      "point": [
+        960,
+        705
+      ],
+      "floor": 0,
+      "width": 36,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-reused-0012",
+      "asset": "icon:18",
+      "point": [
+        1019,
+        699
+      ],
+      "floor": 0,
+      "width": 35,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-reused-0013",
+      "asset": "icon:4",
+      "point": [
+        228,
+        215
+      ],
+      "floor": 0,
+      "width": 28,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-reused-0014",
+      "asset": "icon:4",
+      "point": [
+        428,
+        175
+      ],
+      "floor": 0,
+      "width": 26,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-reused-0015",
+      "asset": "icon:4",
+      "point": [
+        440,
+        283
+      ],
+      "floor": 0,
+      "width": 29,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-reused-0016",
+      "asset": "icon:4",
+      "point": [
+        898,
+        254
+      ],
+      "floor": 0,
+      "width": 25,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-reused-0017",
+      "asset": "icon:4",
+      "point": [
+        766,
+        601
+      ],
+      "floor": 0,
+      "width": 28,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-reused-0018",
+      "asset": "icon:4",
+      "point": [
+        459,
+        518
+      ],
+      "floor": 0,
+      "width": 20,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-reused-0019",
+      "asset": "icon:19",
+      "point": [
+        166,
+        416
+      ],
+      "floor": 0,
+      "width": 66,
+      "layer": "Fences",
+      "height": 16
+    },
+    {
+      "instance": "tropical-reused-0020",
+      "asset": "icon:19",
+      "point": [
+        166,
+        643
+      ],
+      "floor": 0,
+      "width": 66,
+      "layer": "Fences",
+      "height": 16
+    },
+    {
+      "instance": "tropical-reused-0021",
+      "asset": "icon:19",
+      "point": [
+        228,
+        416
+      ],
+      "floor": 0,
+      "width": 66,
+      "layer": "Fences",
+      "height": 16
+    },
+    {
+      "instance": "tropical-reused-0022",
+      "asset": "icon:19",
+      "point": [
+        228,
+        643
+      ],
+      "floor": 0,
+      "width": 66,
+      "layer": "Fences",
+      "height": 16
+    },
+    {
+      "instance": "tropical-reused-0024",
+      "asset": "icon:19",
+      "point": [
+        290,
+        643
+      ],
+      "floor": 0,
+      "width": 66,
+      "layer": "Fences",
+      "height": 16
+    },
+    {
+      "instance": "tropical-reused-0025",
+      "asset": "icon:19",
+      "point": [
+        352,
+        416
+      ],
+      "floor": 0,
+      "width": 66,
+      "layer": "Fences",
+      "height": 16
+    },
+    {
+      "instance": "tropical-reused-0026",
+      "asset": "icon:19",
+      "point": [
+        352,
+        643
+      ],
+      "floor": 0,
+      "width": 66,
+      "layer": "Fences",
+      "height": 16
+    },
+    {
+      "instance": "tropical-reused-0027",
+      "asset": "icon:19",
+      "point": [
+        414,
+        416
+      ],
+      "floor": 0,
+      "width": 66,
+      "layer": "Fences",
+      "height": 16
+    },
+    {
+      "instance": "tropical-reused-0028",
+      "asset": "icon:19",
+      "point": [
+        414,
+        643
+      ],
+      "floor": 0,
+      "width": 66,
+      "layer": "Fences",
+      "height": 16
+    },
+    {
+      "instance": "tropical-reused-0029",
+      "asset": "icon:20",
+      "point": [
+        139,
+        444
+      ],
+      "floor": 0,
+      "width": 12,
+      "layer": "Fences",
+      "height": 42
+    },
+    {
+      "instance": "tropical-reused-0030",
+      "asset": "icon:20",
+      "point": [
+        415,
+        444
+      ],
+      "floor": 0,
+      "width": 12,
+      "layer": "Fences",
+      "height": 42
+    },
+    {
+      "instance": "tropical-reused-0031",
+      "asset": "icon:20",
+      "point": [
+        139,
+        486
+      ],
+      "floor": 0,
+      "width": 12,
+      "layer": "Fences",
+      "height": 42
+    },
+    {
+      "instance": "tropical-reused-0032",
+      "asset": "icon:20",
+      "point": [
+        415,
+        486
+      ],
+      "floor": 0,
+      "width": 12,
+      "layer": "Fences",
+      "height": 42
+    },
+    {
+      "instance": "tropical-reused-0033",
+      "asset": "icon:20",
+      "point": [
+        139,
+        528
+      ],
+      "floor": 0,
+      "width": 12,
+      "layer": "Fences",
+      "height": 42
+    },
+    {
+      "instance": "tropical-reused-0034",
+      "asset": "icon:20",
+      "point": [
+        415,
+        528
+      ],
+      "floor": 0,
+      "width": 12,
+      "layer": "Fences",
+      "height": 42
+    },
+    {
+      "instance": "tropical-reused-0035",
+      "asset": "icon:20",
+      "point": [
+        139,
+        570
+      ],
+      "floor": 0,
+      "width": 12,
+      "layer": "Fences",
+      "height": 42
+    },
+    {
+      "instance": "tropical-reused-0036",
+      "asset": "icon:20",
+      "point": [
+        415,
+        570
+      ],
+      "floor": 0,
+      "width": 12,
+      "layer": "Fences",
+      "height": 42
+    },
+    {
+      "instance": "tropical-reused-0037",
+      "asset": "icon:20",
+      "point": [
+        139,
+        612
+      ],
+      "floor": 0,
+      "width": 12,
+      "layer": "Fences",
+      "height": 42
+    },
+    {
+      "instance": "tropical-reused-0038",
+      "asset": "icon:20",
+      "point": [
+        415,
+        612
+      ],
+      "floor": 0,
+      "width": 12,
+      "layer": "Fences",
+      "height": 42
+    },
+    {
+      "instance": "tropical-reused-0039",
+      "asset": "icon:19",
+      "point": [
+        777,
+        490
+      ],
+      "floor": 0,
+      "width": 68,
+      "layer": "Fences",
+      "height": 15
+    },
+    {
+      "instance": "tropical-reused-0040",
+      "asset": "icon:19",
+      "point": [
+        842,
+        490
+      ],
+      "floor": 0,
+      "width": 68,
+      "layer": "Fences",
+      "height": 15
+    },
+    {
+      "instance": "tropical-reused-0043",
+      "asset": "icon:19",
+      "point": [
+        1037,
+        490
+      ],
+      "floor": 0,
+      "width": 68,
+      "layer": "Fences",
+      "height": 15
+    },
+    {
+      "instance": "tropical-reused-0044",
+      "asset": "icon:19",
+      "point": [
+        1102,
+        490
+      ],
+      "floor": 0,
+      "width": 68,
+      "layer": "Fences",
+      "height": 15
+    },
+    {
+      "instance": "tropical-reused-0045",
+      "asset": "icon:19",
+      "point": [
+        1167,
+        490
+      ],
+      "floor": 0,
+      "width": 68,
+      "layer": "Fences",
+      "height": 15
+    },
+    {
+      "instance": "tropical-reused-0046",
+      "asset": "icon:19",
+      "point": [
+        1232,
+        490
+      ],
+      "floor": 0,
+      "width": 68,
+      "layer": "Fences",
+      "height": 15
+    },
+    {
+      "instance": "tropical-reused-0047",
+      "asset": "icon:20",
+      "point": [
+        1263,
+        347
+      ],
+      "floor": 0,
+      "width": 12,
+      "layer": "Fences",
+      "height": 43
+    },
+    {
+      "instance": "tropical-reused-0048",
+      "asset": "icon:20",
+      "point": [
+        1263,
+        388
+      ],
+      "floor": 0,
+      "width": 12,
+      "layer": "Fences",
+      "height": 43
+    },
+    {
+      "instance": "tropical-reused-0049",
+      "asset": "icon:20",
+      "point": [
+        1263,
+        429
+      ],
+      "floor": 0,
+      "width": 12,
+      "layer": "Fences",
+      "height": 43
+    },
+    {
+      "instance": "tropical-reused-0050",
+      "asset": "icon:20",
+      "point": [
+        1263,
+        470
+      ],
+      "floor": 0,
+      "width": 12,
+      "layer": "Fences",
+      "height": 43
+    },
+    {
+      "instance": "tropical-reused-0051",
+      "asset": "icon:23",
+      "point": [
+        652.46,
+        537.46
+      ],
+      "floor": 0,
+      "width": 14.635848718128969,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0052",
+      "asset": "icon:23",
+      "point": [
+        545.31,
+        457.74
+      ],
+      "floor": 0,
+      "width": 13.222794751295655,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0053",
+      "asset": "icon:24",
+      "point": [
+        143.89,
+        302.36
+      ],
+      "floor": 0,
+      "width": 12.234479358191974,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0054",
+      "asset": "icon:23",
+      "point": [
+        581.92,
+        153.08
+      ],
+      "floor": 0,
+      "width": 15.184975652389177,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0055",
+      "asset": "icon:23",
+      "point": [
+        961.32,
+        469.93
+      ],
+      "floor": 0,
+      "width": 9.4972263366256,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0056",
+      "asset": "icon:24",
+      "point": [
+        167.19,
+        99.44
+      ],
+      "floor": 0,
+      "width": 10.000758446865438,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0057",
+      "asset": "icon:23",
+      "point": [
+        872.21,
+        470.05
+      ],
+      "floor": 0,
+      "width": 14.846865173613333,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0058",
+      "asset": "icon:23",
+      "point": [
+        848.49,
+        260.21
+      ],
+      "floor": 0,
+      "width": 14.15837862316219,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0059",
+      "asset": "icon:24",
+      "point": [
+        520.97,
+        347.24
+      ],
+      "floor": 0,
+      "width": 14.891172493489803,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0060",
+      "asset": "icon:23",
+      "point": [
+        756.72,
+        484.8
+      ],
+      "floor": 0,
+      "width": 10.330595868962742,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0061",
+      "asset": "icon:23",
+      "point": [
+        996.4,
+        532.18
+      ],
+      "floor": 0,
+      "width": 13.126609543548472,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0062",
+      "asset": "icon:24",
+      "point": [
+        789.74,
+        113.77
+      ],
+      "floor": 0,
+      "width": 14.878744083841266,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0063",
+      "asset": "icon:23",
+      "point": [
+        770.47,
+        535.58
+      ],
+      "floor": 0,
+      "width": 13.995894725526497,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0064",
+      "asset": "icon:23",
+      "point": [
+        1000.64,
+        462.14
+      ],
+      "floor": 0,
+      "width": 15.608727879146526,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0065",
+      "asset": "icon:24",
+      "point": [
+        389.01,
+        133.13
+      ],
+      "floor": 0,
+      "width": 9.273413793261504,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0066",
+      "asset": "icon:23",
+      "point": [
+        736.16,
+        498.86
+      ],
+      "floor": 0,
+      "width": 11.852844080765038,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0067",
+      "asset": "icon:23",
+      "point": [
+        811.56,
+        605.4
+      ],
+      "floor": 0,
+      "width": 15.520326367944747,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0068",
+      "asset": "icon:24",
+      "point": [
+        688.47,
+        335.34
+      ],
+      "floor": 0,
+      "width": 14.450002445167549,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0069",
+      "asset": "icon:23",
+      "point": [
+        1107.77,
+        343.31
+      ],
+      "floor": 0,
+      "width": 15.861103793943638,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0070",
+      "asset": "icon:23",
+      "point": [
+        266.27,
+        127.25
+      ],
+      "floor": 0,
+      "width": 10.702415264205083,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0071",
+      "asset": "icon:24",
+      "point": [
+        910.6,
+        147.08
+      ],
+      "floor": 0,
+      "width": 14.74904878961783,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0072",
+      "asset": "icon:23",
+      "point": [
+        234.75,
+        147.79
+      ],
+      "floor": 0,
+      "width": 11.290162323219288,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0073",
+      "asset": "icon:23",
+      "point": [
+        1142.55,
+        135.94
+      ],
+      "floor": 0,
+      "width": 12.813170650093078,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0074",
+      "asset": "icon:24",
+      "point": [
+        969.37,
+        573.57
+      ],
+      "floor": 0,
+      "width": 10.758528484422383,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0075",
+      "asset": "icon:23",
+      "point": [
+        534.9,
+        314.48
+      ],
+      "floor": 0,
+      "width": 15.471133069201613,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0076",
+      "asset": "icon:23",
+      "point": [
+        395.92,
+        111.7
+      ],
+      "floor": 0,
+      "width": 9.319521616949334,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0077",
+      "asset": "icon:24",
+      "point": [
+        529.57,
+        225.26
+      ],
+      "floor": 0,
+      "width": 10.008303999262145,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0078",
+      "asset": "icon:23",
+      "point": [
+        1128.76,
+        508.73
+      ],
+      "floor": 0,
+      "width": 12.791965160829605,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0079",
+      "asset": "icon:23",
+      "point": [
+        167.81,
+        266.59
+      ],
+      "floor": 0,
+      "width": 14.869691715998893,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0080",
+      "asset": "icon:24",
+      "point": [
+        1071.21,
+        660.46
+      ],
+      "floor": 0,
+      "width": 12.125754667475357,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0081",
+      "asset": "icon:23",
+      "point": [
+        1110.93,
+        230.46
+      ],
+      "floor": 0,
+      "width": 14.10487386951422,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0082",
+      "asset": "icon:23",
+      "point": [
+        526.59,
+        383.47
+      ],
+      "floor": 0,
+      "width": 12.146530601727854,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0083",
+      "asset": "icon:24",
+      "point": [
+        964.02,
+        253.47
+      ],
+      "floor": 0,
+      "width": 13.225400061291074,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0084",
+      "asset": "icon:23",
+      "point": [
+        1198.13,
+        324.75
+      ],
+      "floor": 0,
+      "width": 14.860510891068644,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0085",
+      "asset": "icon:23",
+      "point": [
+        1083.64,
+        134.03
+      ],
+      "floor": 0,
+      "width": 12.203283442094227,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0086",
+      "asset": "icon:24",
+      "point": [
+        905.23,
+        658.78
+      ],
+      "floor": 0,
+      "width": 9.572607407208451,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0087",
+      "asset": "icon:23",
+      "point": [
+        1143.03,
+        564.94
+      ],
+      "floor": 0,
+      "width": 14.088426852881407,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0088",
+      "asset": "icon:23",
+      "point": [
+        326.71,
+        234.06
+      ],
+      "floor": 0,
+      "width": 15.81672944916763,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0089",
+      "asset": "icon:24",
+      "point": [
+        448.67,
+        232.57
+      ],
+      "floor": 0,
+      "width": 15.29655516196372,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0090",
+      "asset": "icon:23",
+      "point": [
+        126.15,
+        270.17
+      ],
+      "floor": 0,
+      "width": 11.360517784563513,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0091",
+      "asset": "icon:23",
+      "point": [
+        1013.59,
+        480.99
+      ],
+      "floor": 0,
+      "width": 10.446536310670378,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0092",
+      "asset": "icon:24",
+      "point": [
+        916.85,
+        620.7
+      ],
+      "floor": 0,
+      "width": 13.632568130045804,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0093",
+      "asset": "icon:23",
+      "point": [
+        465.73,
+        482.46
+      ],
+      "floor": 0,
+      "width": 9.885673337455975,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0094",
+      "asset": "icon:23",
+      "point": [
+        834.57,
+        448.86
+      ],
+      "floor": 0,
+      "width": 14.645475809625545,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0095",
+      "asset": "icon:24",
+      "point": [
+        582.84,
+        199.03
+      ],
+      "floor": 0,
+      "width": 12.402114148708547,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0096",
+      "asset": "icon:23",
+      "point": [
+        963.71,
+        445.88
+      ],
+      "floor": 0,
+      "width": 12.149457951181674,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0097",
+      "asset": "icon:23",
+      "point": [
+        695.75,
+        541.94
+      ],
+      "floor": 0,
+      "width": 11.553044973042969,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0098",
+      "asset": "icon:24",
+      "point": [
+        1106.0,
+        670.93
+      ],
+      "floor": 0,
+      "width": 11.280777071806224,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0099",
+      "asset": "icon:23",
+      "point": [
+        459.23,
+        199.51
+      ],
+      "floor": 0,
+      "width": 10.828855059497899,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0100",
+      "asset": "icon:23",
+      "point": [
+        773.89,
+        217.39
+      ],
+      "floor": 0,
+      "width": 12.456458339199838,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0101",
+      "asset": "icon:24",
+      "point": [
+        1167.17,
+        521.66
+      ],
+      "floor": 0,
+      "width": 10.892968949186928,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0102",
+      "asset": "icon:23",
+      "point": [
+        574.44,
+        102.32
+      ],
+      "floor": 0,
+      "width": 11.253074383896962,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0103",
+      "asset": "icon:23",
+      "point": [
+        891.71,
+        279.69
+      ],
+      "floor": 0,
+      "width": 9.403146150091315,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0104",
+      "asset": "icon:24",
+      "point": [
+        366.37,
+        206.61
+      ],
+      "floor": 0,
+      "width": 15.58412000738721,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0105",
+      "asset": "icon:23",
+      "point": [
+        556.73,
+        325.4
+      ],
+      "floor": 0,
+      "width": 9.145357249010384,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0106",
+      "asset": "icon:23",
+      "point": [
+        821.3,
+        169.05
+      ],
+      "floor": 0,
+      "width": 14.187468098832692,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0107",
+      "asset": "icon:24",
+      "point": [
+        1179.69,
+        310.3
+      ],
+      "floor": 0,
+      "width": 14.038901180718252,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0108",
+      "asset": "icon:23",
+      "point": [
+        1224.66,
+        325.01
+      ],
+      "floor": 0,
+      "width": 10.721198142091664,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0109",
+      "asset": "icon:23",
+      "point": [
+        686.01,
+        489.77
+      ],
+      "floor": 0,
+      "width": 11.450665730340317,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0110",
+      "asset": "icon:24",
+      "point": [
+        1093.65,
+        523.3
+      ],
+      "floor": 0,
+      "width": 10.25087092829552,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0111",
+      "asset": "icon:23",
+      "point": [
+        170.87,
+        230.07
+      ],
+      "floor": 0,
+      "width": 13.645466130994656,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0112",
+      "asset": "icon:23",
+      "point": [
+        491.85,
+        247.2
+      ],
+      "floor": 0,
+      "width": 9.907094377007072,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0113",
+      "asset": "icon:24",
+      "point": [
+        875.75,
+        512.61
+      ],
+      "floor": 0,
+      "width": 13.765183576813335,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0114",
+      "asset": "icon:23",
+      "point": [
+        790.11,
+        577.56
+      ],
+      "floor": 0,
+      "width": 14.909694456672598,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-reused-0115",
+      "asset": "icon:23",
+      "point": [
+        717.75,
+        356.66
+      ],
+      "floor": 0,
+      "width": 11.557019930296372,
+      "layer": "Flowers"
+    },
+    {
+      "instance": "tropical-trees-0116",
+      "asset": "icon:25",
+      "point": [
+        138,
+        185
+      ],
+      "floor": 0,
+      "width": 252,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0117",
+      "asset": "icon:25",
+      "point": [
+        1200,
+        382
+      ],
+      "floor": 0,
+      "width": 247,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-decorations-0118",
+      "asset": "icon:29",
+      "point": [
+        316,
+        186
+      ],
+      "floor": 0,
+      "width": 142,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-decorations-0119",
+      "asset": "icon:29",
+      "point": [
+        1112,
+        245
+      ],
+      "floor": 0,
+      "width": 85,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-decorations-0120",
+      "asset": "icon:30",
+      "point": [
+        843,
+        193
+      ],
+      "floor": 0,
+      "width": 179,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-decorations-0121",
+      "asset": "icon:31",
+      "point": [
+        1018,
+        190
+      ],
+      "floor": 0,
+      "width": 153,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-decorations-0122",
+      "asset": "icon:33",
+      "point": [
+        480,
+        365
+      ],
+      "floor": 0,
+      "width": 183,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-decorations-0123",
+      "asset": "icon:34",
+      "point": [
+        780,
+        328
+      ],
+      "floor": 0,
+      "width": 137,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-decorations-0124",
+      "asset": "icon:39",
+      "point": [
+        1182,
+        424
+      ],
+      "floor": 0,
+      "width": 60,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-decorations-0125",
+      "asset": "icon:40",
+      "point": [
+        843,
+        237
+      ],
+      "floor": 0,
+      "width": 28,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-decorations-0126",
+      "asset": "icon:30",
+      "point": [
+        788,
+        608
+      ],
+      "floor": 0,
+      "width": 172,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-decorations-0127",
+      "asset": "icon:30",
+      "point": [
+        1063,
+        616
+      ],
+      "floor": 0,
+      "width": 178,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-decorations-0128",
+      "asset": "icon:29",
+      "point": [
+        1205,
+        703
+      ],
+      "floor": 0,
+      "width": 132,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-decorations-0129",
+      "asset": "icon:38",
+      "point": [
+        137,
+        586
+      ],
+      "floor": 0,
+      "width": 36,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-decorations-0130",
+      "asset": "icon:32",
+      "point": [
+        119,
+        319
+      ],
+      "floor": 0,
+      "width": 104,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-trees-0131",
+      "asset": "icon:28",
+      "point": [
+        729,
+        146
+      ],
+      "floor": 0,
+      "width": 80,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0132",
+      "asset": "icon:28",
+      "point": [
+        755,
+        85
+      ],
+      "floor": 0,
+      "width": 79,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0133",
+      "asset": "icon:27",
+      "point": [
+        744,
+        245
+      ],
+      "floor": 0,
+      "width": 73,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0134",
+      "asset": "icon:27",
+      "point": [
+        512,
+        136
+      ],
+      "floor": 0,
+      "width": 75,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0135",
+      "asset": "icon:27",
+      "point": [
+        553,
+        136
+      ],
+      "floor": 0,
+      "width": 70,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0136",
+      "asset": "icon:28",
+      "point": [
+        722,
+        669
+      ],
+      "floor": 0,
+      "width": 79,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0137",
+      "asset": "icon:28",
+      "point": [
+        595,
+        712
+      ],
+      "floor": 0,
+      "width": 88,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0138",
+      "asset": "icon:28",
+      "point": [
+        555,
+        658
+      ],
+      "floor": 0,
+      "width": 80,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0139",
+      "asset": "icon:28",
+      "point": [
+        581,
+        592
+      ],
+      "floor": 0,
+      "width": 75,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0140",
+      "asset": "icon:28",
+      "point": [
+        849,
+        714
+      ],
+      "floor": 0,
+      "width": 83,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0141",
+      "asset": "icon:27",
+      "point": [
+        770,
+        704
+      ],
+      "floor": 0,
+      "width": 80,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0142",
+      "asset": "icon:27",
+      "point": [
+        1250,
+        189
+      ],
+      "floor": 0,
+      "width": 85,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0143",
+      "asset": "icon:27",
+      "point": [
+        1225,
+        112
+      ],
+      "floor": 0,
+      "width": 86,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0144",
+      "asset": "icon:26",
+      "point": [
+        383,
+        132
+      ],
+      "floor": 0,
+      "width": 73,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0145",
+      "asset": "icon:26",
+      "point": [
+        591,
+        60
+      ],
+      "floor": 0,
+      "width": 74,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0146",
+      "asset": "icon:26",
+      "point": [
+        801,
+        63
+      ],
+      "floor": 0,
+      "width": 80,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0147",
+      "asset": "icon:26",
+      "point": [
+        839,
+        42
+      ],
+      "floor": 0,
+      "width": 80,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0148",
+      "asset": "icon:26",
+      "point": [
+        51,
+        266
+      ],
+      "floor": 0,
+      "width": 76,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0149",
+      "asset": "icon:26",
+      "point": [
+        35,
+        692
+      ],
+      "floor": 0,
+      "width": 91,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0150",
+      "asset": "icon:26",
+      "point": [
+        463,
+        703
+      ],
+      "floor": 0,
+      "width": 89,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0151",
+      "asset": "icon:26",
+      "point": [
+        524,
+        712
+      ],
+      "floor": 0,
+      "width": 91,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0152",
+      "asset": "icon:26",
+      "point": [
+        392,
+        695
+      ],
+      "floor": 0,
+      "width": 90,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0153",
+      "asset": "icon:26",
+      "point": [
+        1193,
+        682
+      ],
+      "floor": 0,
+      "width": 88,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0154",
+      "asset": "icon:26",
+      "point": [
+        1238,
+        602
+      ],
+      "floor": 0,
+      "width": 90,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0155",
+      "asset": "icon:26",
+      "point": [
+        1260,
+        79
+      ],
+      "floor": 0,
+      "width": 96,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-farm-0156",
+      "asset": "icon:37",
+      "point": [
+        210,
+        486
+      ],
+      "floor": 0,
+      "width": 128,
+      "layer": "Farm",
+      "height": 101,
+      "elevation": 1.2
+    },
+    {
+      "instance": "tropical-farm-0157",
+      "asset": "icon:37",
+      "point": [
+        344,
+        486
+      ],
+      "floor": 0,
+      "width": 128,
+      "layer": "Farm",
+      "height": 101,
+      "elevation": 1.2
+    },
+    {
+      "instance": "tropical-farm-0158",
+      "asset": "icon:37",
+      "point": [
+        210,
+        597
+      ],
+      "floor": 0,
+      "width": 128,
+      "layer": "Farm",
+      "height": 101,
+      "elevation": 1.2
+    },
+    {
+      "instance": "tropical-farm-0159",
+      "asset": "icon:37",
+      "point": [
+        344,
+        597
+      ],
+      "floor": 0,
+      "width": 128,
+      "layer": "Farm",
+      "height": 101,
+      "elevation": 1.2
+    },
+    {
+      "instance": "tropical-decorations-0160",
+      "asset": "icon:36",
+      "point": [
+        663.0,
+        118
+      ],
+      "floor": 0,
+      "width": 45,
+      "layer": "Decorations",
+      "height": 30,
+      "elevation": 2.2
+    },
+    {
+      "instance": "tropical-decorations-0161",
+      "asset": "icon:36",
+      "point": [
+        644.0,
+        303
+      ],
+      "floor": 0,
+      "width": 45,
+      "layer": "Decorations",
+      "height": 30,
+      "elevation": 2.2
+    },
+    {
+      "instance": "tropical-decorations-0162",
+      "asset": "icon:36",
+      "point": [
+        607.5,
+        511
+      ],
+      "floor": 0,
+      "width": 40.800000000000004,
+      "layer": "Decorations",
+      "height": 30,
+      "elevation": 2.2
+    },
+    {
+      "instance": "tropical-decorations-0163",
+      "asset": "icon:36",
+      "point": [
+        643.5,
+        675
+      ],
+      "floor": 0,
+      "width": 45,
+      "layer": "Decorations",
+      "height": 30,
+      "elevation": 2.2
+    },
+    {
+      "instance": "tropical-decorations-0164",
+      "asset": "icon:35",
+      "point": [
+        672.94,
+        277
+      ],
+      "floor": 0,
+      "width": 25,
+      "layer": "Decorations",
+      "height": 80,
+      "elevation": 2.3
+    },
+    {
+      "instance": "tropical-decorations-0165",
+      "asset": "icon:6",
+      "point": [
+        776,
+        483
+      ],
+      "floor": 0,
+      "width": 67,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-decorations-0166",
+      "asset": "icon:6",
+      "point": [
+        429,
+        150
+      ],
+      "floor": 0,
+      "width": 60,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-decorations-0167",
+      "asset": "icon:6",
+      "point": [
+        274,
+        221
+      ],
+      "floor": 0,
+      "width": 62,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-decorations-0168",
+      "asset": "icon:18",
+      "point": [
+        1098,
+        272
+      ],
+      "floor": 0,
+      "width": 48,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-decorations-0169",
+      "asset": "icon:18",
+      "point": [
+        1105,
+        310
+      ],
+      "floor": 0,
+      "width": 42,
+      "layer": "Decorations"
+    },
+    {
+      "instance": "tropical-trees-0170",
+      "asset": "icon:26",
+      "point": [
+        42.66,
+        620.15
+      ],
+      "floor": 0,
+      "width": 67.3229098907279,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0171",
+      "asset": "icon:26",
+      "point": [
+        38.43,
+        583.12
+      ],
+      "floor": 0,
+      "width": 62.478153433013674,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0172",
+      "asset": "icon:26",
+      "point": [
+        22.62,
+        510.95
+      ],
+      "floor": 0,
+      "width": 59.08964351380105,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0173",
+      "asset": "icon:26",
+      "point": [
+        39.88,
+        441.62
+      ],
+      "floor": 0,
+      "width": 69.20563080819147,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0174",
+      "asset": "icon:26",
+      "point": [
+        21.15,
+        646.38
+      ],
+      "floor": 0,
+      "width": 66.29315400752316,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0175",
+      "asset": "icon:26",
+      "point": [
+        48.9,
+        429.96
+      ],
+      "floor": 0,
+      "width": 63.97482184475382,
+      "layer": "Trees"
+    },
+    {
+      "instance": "tropical-trees-0176",
+      "asset": "icon:26",
+      "point": [
+        44.2,
+        437.13
+      ],
+      "floor": 0,
+      "width": 48.57274924045802,
+      "layer": "Trees"
+    }
+  ],
+  "bridges": [
+    {
+      "instance": "bamboo-river-bridge",
+      "style": 5,
+      "start": [
+        555,
+        416
+      ],
+      "end": [
+        657,
+        416
+      ],
+      "width": 75,
+      "floor": 0,
+      "bank_overlap": 26,
+      "autoDetected": true
+    }
+  ],
+  "stairs": [
+    {
+      "instance": "north-stairs-1",
+      "asset": "stairs:1",
+      "start": [
+        402,
+        132
+      ],
+      "end": [
+        402,
+        44
+      ],
+      "width": 48,
+      "from_floor": 0,
+      "to_floor": 2
+    }
+  ],
+  "sourceReference": "authoring/source/reference-tropical.jpg",
+  "layers": [
+    "Terrain",
+    "Water",
+    "Trees",
+    "Decorations",
+    "Farm",
+    "Fences",
+    "Flowers",
+    "Bridges",
+    "Stairs"
+  ],
+  "method": "tropical recipe; append icon IDs 25–40 and bridge style 5, reuse old art; terrain rebuilt independently",
+  "name": "Làng tre và đình mái ngói",
+  "theme": "tropical",
+  "fenceGates": [
+    {
+      "name": "farm-north-entry",
+      "point": [
+        290,
+        416
+      ],
+      "width": 56,
+      "height": 32
+    }
+  ],
+  "fenceRouting": {
+    "clearance": 12,
+    "before": 32,
+    "kept": 29,
+    "removed": [
+      {
+        "instance": "tropical-reused-0023",
+        "point": [
+          290,
+          416
+        ],
+        "reason": "farm-north-entry"
+      },
+      {
+        "instance": "tropical-reused-0041",
+        "point": [
+          907,
+          490
+        ],
+        "reason": "road-and-player-clearance"
+      },
+      {
+        "instance": "tropical-reused-0042",
+        "point": [
+          972,
+          490
+        ],
+        "reason": "road-and-player-clearance"
+      }
+    ]
+  }
+}

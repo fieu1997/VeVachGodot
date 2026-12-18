@@ -1,0 +1,25 @@
+Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org
+
+PASS Eff popup exposes all five reusable presets
+PASS Choosing actual popup button selects fire
+PASS Touch stamp waits for release so a pinch cannot add an accidental effect
+PASS Two-finger gesture never adds an effect
+PASS One-finger touch adds the selected effect
+PASS Adding effects does not rebuild terrain
+PASS Effect drag preserves grab offset without jumping
+PASS Dragging moves effect data and its existing sprite
+PASS Tint, speed and size controls update the selected effect
+PASS Disabling an effect hides its visual
+PASS Map with effect saves
+PASS Editable save preserves independent effect settings
+PASS Saved map reopens with reusable effect nodes
+PASS Native game export with effects succeeds
+PASS Game layout keeps effects separately from icons
+PASS Phone export creates one portable bundle
+PASS Portable bundle includes terrain, layout, assets and effect runtime
+PASS Effect erase tool removes a selected effect
+PASS Undo restores erased effect
+PASS Malformed effect IDs reject without runtime errors
+PASS Malformed effect lists reject atomically
+PASS Paused effects keep constant nodes, clock and terrain jobs
+{"checks":"actual popup, phone touch/pinch, add, move without jump, controls, erase/undo, save/reopen, portable export, validation and bounded paused runtime","failed":0,"passed":22}

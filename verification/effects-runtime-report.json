@@ -1,0 +1,5 @@
+{
+	"checks": "2 sprite-sheet presets ONLY (Thác nước & Sóng lan), zero procedural effects, length stretch, shared materials, touch/pinch, move, erase/undo, save/reopen, portable & JSON export, validation",
+	"failed": 0,
+	"passed": 32
+}

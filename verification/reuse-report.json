@@ -1,0 +1,10 @@
+{
+  "sameCatalogPath": true,
+  "sameDecorationIDs": true,
+  "differentWaterMask": true,
+  "differentGrassPalette": true,
+  "differentBridgeEndpoints": true,
+  "differentActualPreview": true,
+  "oneCommandCompleted": true,
+  "oneCommandScriptErrors": false
+}

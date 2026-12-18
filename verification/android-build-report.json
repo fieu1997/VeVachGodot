@@ -1,0 +1,20 @@
+{
+  "version": "2.7.1",
+  "package": "com.atlas.godoteditor",
+  "minimumAndroid": 8,
+  "minSdk": 26,
+  "ABIs": [
+    "arm64-v8a",
+    "armeabi-v7a"
+  ],
+  "APKBytes": 112001931,
+  "APKSHA256": "88abe841e1c841f6dfa6e7002796f1212078c867d16646edd10a28f06bd7a94d",
+  "packSHA256": "a4646a53d79204a4555c336f4aa0aca7fd01b389b0ba863397141cf9aaf68db1",
+  "signatureVerified": true,
+  "sameSigningCertificateAs270": true,
+  "matchingNativePackVerified": true,
+  "emulatorAndPhoneDexIdentical": true,
+  "embeddedPackResourceURI": "res://editor.pck",
+  "noWebRuntime": true,
+  "androidHardwareTested": false
+}

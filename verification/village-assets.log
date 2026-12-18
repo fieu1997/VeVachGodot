@@ -1,0 +1,580 @@
+PASS icon IDs contiguous from 1, original range preserved
+PASS assets/icon/1.png is real transparent sprite
+PASS assets/icon/1.png SHA-256
+PASS assets/icon/2.png is real transparent sprite
+PASS assets/icon/2.png SHA-256
+PASS assets/icon/3.png is real transparent sprite
+PASS assets/icon/3.png SHA-256
+PASS assets/icon/4.png is real transparent sprite
+PASS assets/icon/4.png SHA-256
+PASS assets/icon/5.png is real transparent sprite
+PASS assets/icon/5.png SHA-256
+PASS assets/icon/6.png is real transparent sprite
+PASS assets/icon/6.png SHA-256
+PASS assets/icon/7.png is real transparent sprite
+PASS assets/icon/7.png SHA-256
+PASS assets/icon/8.png is real transparent sprite
+PASS assets/icon/8.png SHA-256
+PASS assets/icon/9.png is real transparent sprite
+PASS assets/icon/9.png SHA-256
+PASS assets/icon/10.png is real transparent sprite
+PASS assets/icon/10.png SHA-256
+PASS assets/icon/11.png is real transparent sprite
+PASS assets/icon/11.png SHA-256
+PASS assets/icon/12.png is real transparent sprite
+PASS assets/icon/12.png SHA-256
+PASS assets/icon/13.png is real transparent sprite
+PASS assets/icon/13.png SHA-256
+PASS assets/icon/14.png is real transparent sprite
+PASS assets/icon/14.png SHA-256
+PASS assets/icon/15.png is real transparent sprite
+PASS assets/icon/15.png SHA-256
+PASS assets/icon/16.png is real transparent sprite
+PASS assets/icon/16.png SHA-256
+PASS assets/icon/17.png is real transparent sprite
+PASS assets/icon/17.png SHA-256
+PASS assets/icon/18.png is real transparent sprite
+PASS assets/icon/18.png SHA-256
+PASS assets/icon/19.png is real transparent sprite
+PASS assets/icon/19.png SHA-256
+PASS assets/icon/20.png is real transparent sprite
+PASS assets/icon/20.png SHA-256
+PASS assets/icon/21.png is real transparent sprite
+PASS assets/icon/21.png SHA-256
+PASS assets/icon/22.png is real transparent sprite
+PASS assets/icon/22.png SHA-256
+PASS assets/icon/23.png is real transparent sprite
+PASS assets/icon/23.png SHA-256
+PASS assets/icon/24.png is real transparent sprite
+PASS assets/icon/24.png SHA-256
+PASS assets/icon/25.png is real transparent sprite
+PASS assets/icon/25.png SHA-256
+PASS assets/icon/26.png is real transparent sprite
+PASS assets/icon/26.png SHA-256
+PASS assets/icon/27.png is real transparent sprite
+PASS assets/icon/27.png SHA-256
+PASS assets/icon/28.png is real transparent sprite
+PASS assets/icon/28.png SHA-256
+PASS assets/icon/29.png is real transparent sprite
+PASS assets/icon/29.png SHA-256
+PASS assets/icon/30.png is real transparent sprite
+PASS assets/icon/30.png SHA-256
+PASS assets/icon/31.png is real transparent sprite
+PASS assets/icon/31.png SHA-256
+PASS assets/icon/32.png is real transparent sprite
+PASS assets/icon/32.png SHA-256
+PASS assets/icon/33.png is real transparent sprite
+PASS assets/icon/33.png SHA-256
+PASS assets/icon/34.png is real transparent sprite
+PASS assets/icon/34.png SHA-256
+PASS assets/icon/35.png is real transparent sprite
+PASS assets/icon/35.png SHA-256
+PASS assets/icon/36.png is real transparent sprite
+PASS assets/icon/36.png SHA-256
+PASS assets/icon/37.png is real transparent sprite
+PASS assets/icon/37.png SHA-256
+PASS assets/icon/38.png is real transparent sprite
+PASS assets/icon/38.png SHA-256
+PASS assets/icon/39.png is real transparent sprite
+PASS assets/icon/39.png SHA-256
+PASS assets/icon/40.png is real transparent sprite
+PASS assets/icon/40.png SHA-256
+PASS bridge IDs contiguous from 1, original range preserved
+PASS assets/bridge/1.png is real transparent sprite
+PASS assets/bridge/1.png SHA-256
+PASS assets/bridge/2.png is real transparent sprite
+PASS assets/bridge/2.png SHA-256
+PASS assets/bridge/3.png is real transparent sprite
+PASS assets/bridge/3.png SHA-256
+PASS assets/bridge/4.png is real transparent sprite
+PASS assets/bridge/4.png SHA-256
+PASS assets/bridge/5.png is real transparent sprite
+PASS assets/bridge/5.png SHA-256
+PASS stairs IDs contiguous from 1, original range preserved
+PASS assets/stairs/1.png is real transparent sprite
+PASS assets/stairs/1.png SHA-256
+PASS assets/stairs/2.png is real transparent sprite
+PASS assets/stairs/2.png SHA-256
+PASS assets/stairs/3.png is real transparent sprite
+PASS assets/stairs/3.png SHA-256
+PASS assets/stairs/4.png is real transparent sprite
+PASS assets/stairs/4.png SHA-256
+PASS bridge module assets/bridge/parts/1/left.png
+PASS bridge module assets/bridge/parts/1/middle.png
+PASS bridge module assets/bridge/parts/1/right.png
+PASS bridge module assets/bridge/parts/2/left.png
+PASS bridge module assets/bridge/parts/2/middle.png
+PASS bridge module assets/bridge/parts/2/right.png
+PASS bridge module assets/bridge/parts/3/left.png
+PASS bridge module assets/bridge/parts/3/middle.png
+PASS bridge module assets/bridge/parts/3/right.png
+PASS bridge module assets/bridge/parts/4/left.png
+PASS bridge module assets/bridge/parts/4/middle.png
+PASS bridge module assets/bridge/parts/4/right.png
+PASS bridge module assets/bridge/parts/5/left.png
+PASS bridge module assets/bridge/parts/5/middle.png
+PASS bridge module assets/bridge/parts/5/right.png
+PASS Retained village placements
+PASS valid instance decorations-0001
+PASS valid instance decorations-0002
+PASS valid instance decorations-0003
+PASS valid instance decorations-0004
+PASS valid instance decorations-0005
+PASS valid instance decorations-0006
+PASS valid instance decorations-0007
+PASS valid instance decorations-0008
+PASS valid instance decorations-0009
+PASS valid instance decorations-0010
+PASS valid instance decorations-0011
+PASS valid instance decorations-0012
+PASS valid instance decorations-0013
+PASS valid instance decorations-0014
+PASS valid instance decorations-0015
+PASS valid instance decorations-0016
+PASS valid instance decorations-0017
+PASS valid instance decorations-0018
+PASS valid instance decorations-0019
+PASS valid instance trees-0020
+PASS valid instance trees-0021
+PASS valid instance trees-0022
+PASS valid instance trees-0023
+PASS valid instance trees-0024
+PASS valid instance trees-0025
+PASS valid instance trees-0026
+PASS valid instance trees-0027
+PASS valid instance trees-0028
+PASS valid instance trees-0029
+PASS valid instance trees-0030
+PASS valid instance trees-0031
+PASS valid instance trees-0032
+PASS valid instance trees-0033
+PASS valid instance trees-0034
+PASS valid instance trees-0035
+PASS valid instance trees-0036
+PASS valid instance trees-0037
+PASS valid instance trees-0038
+PASS valid instance trees-0039
+PASS valid instance trees-0040
+PASS valid instance trees-0041
+PASS valid instance trees-0042
+PASS valid instance trees-0043
+PASS valid instance trees-0044
+PASS valid instance trees-0045
+PASS valid instance trees-0046
+PASS valid instance trees-0047
+PASS valid instance trees-0048
+PASS valid instance trees-0049
+PASS valid instance trees-0050
+PASS valid instance decorations-0051
+PASS valid instance decorations-0052
+PASS valid instance decorations-0053
+PASS valid instance decorations-0054
+PASS valid instance decorations-0055
+PASS valid instance decorations-0056
+PASS valid instance farm-0057
+PASS valid instance farm-0058
+PASS valid instance farm-0059
+PASS valid instance farm-0060
+PASS valid instance farm-0061
+PASS valid instance farm-0062
+PASS valid instance farm-0063
+PASS valid instance farm-0064
+PASS valid instance farm-0065
+PASS valid instance farm-0066
+PASS valid instance farm-0067
+PASS valid instance farm-0068
+PASS valid instance farm-0069
+PASS valid instance farm-0070
+PASS valid instance farm-0071
+PASS valid instance farm-0072
+PASS valid instance farm-0073
+PASS valid instance farm-0074
+PASS valid instance farm-0075
+PASS valid instance farm-0076
+PASS valid instance farm-0077
+PASS valid instance farm-0078
+PASS valid instance farm-0079
+PASS valid instance farm-0080
+PASS valid instance farm-0081
+PASS valid instance farm-0082
+PASS valid instance farm-0083
+PASS valid instance farm-0084
+PASS valid instance farm-0085
+PASS valid instance farm-0086
+PASS valid instance farm-0087
+PASS valid instance farm-0088
+PASS valid instance farm-0089
+PASS valid instance farm-0090
+PASS valid instance farm-0091
+PASS valid instance farm-0092
+PASS valid instance farm-0093
+PASS valid instance farm-0094
+PASS valid instance farm-0095
+PASS valid instance farm-0096
+PASS valid instance farm-0097
+PASS valid instance farm-0098
+PASS valid instance farm-0099
+PASS valid instance farm-0100
+PASS valid instance farm-0101
+PASS valid instance farm-0102
+PASS valid instance farm-0103
+PASS valid instance farm-0104
+PASS valid instance farm-0105
+PASS valid instance farm-0106
+PASS valid instance farm-0107
+PASS valid instance farm-0108
+PASS valid instance farm-0109
+PASS valid instance farm-0110
+PASS valid instance farm-0111
+PASS valid instance farm-0112
+PASS valid instance farm-0113
+PASS valid instance farm-0114
+PASS valid instance farm-0115
+PASS valid instance farm-0116
+PASS valid instance farm-0117
+PASS valid instance fences-0118
+PASS valid instance fences-0119
+PASS valid instance fences-0120
+PASS valid instance fences-0121
+PASS valid instance fences-0123
+PASS valid instance fences-0124
+PASS valid instance fences-0125
+PASS valid instance fences-0126
+PASS valid instance fences-0127
+PASS valid instance fences-0128
+PASS valid instance fences-0129
+PASS valid instance fences-0130
+PASS valid instance fences-0131
+PASS valid instance fences-0132
+PASS valid instance fences-0133
+PASS valid instance fences-0134
+PASS valid instance fences-0135
+PASS valid instance fences-0136
+PASS valid instance fences-0137
+PASS valid instance fences-0138
+PASS valid instance fences-0139
+PASS valid instance fences-0142
+PASS valid instance fences-0143
+PASS valid instance fences-0144
+PASS valid instance fences-0145
+PASS valid instance fences-0146
+PASS valid instance fences-0147
+PASS valid instance fences-0148
+PASS valid instance fences-0149
+PASS valid instance flowers-0150
+PASS valid instance flowers-0151
+PASS valid instance flowers-0152
+PASS valid instance flowers-0153
+PASS valid instance flowers-0154
+PASS valid instance flowers-0155
+PASS valid instance flowers-0156
+PASS valid instance flowers-0157
+PASS valid instance flowers-0158
+PASS valid instance flowers-0159
+PASS valid instance flowers-0160
+PASS valid instance flowers-0161
+PASS valid instance flowers-0162
+PASS valid instance flowers-0163
+PASS valid instance flowers-0164
+PASS valid instance flowers-0165
+PASS valid instance flowers-0166
+PASS valid instance flowers-0167
+PASS valid instance flowers-0168
+PASS valid instance flowers-0169
+PASS valid instance flowers-0170
+PASS valid instance flowers-0171
+PASS valid instance flowers-0172
+PASS valid instance flowers-0173
+PASS valid instance flowers-0174
+PASS valid instance flowers-0175
+PASS valid instance flowers-0176
+PASS valid instance flowers-0177
+PASS valid instance flowers-0178
+PASS valid instance flowers-0179
+PASS valid instance flowers-0180
+PASS valid instance flowers-0181
+PASS valid instance flowers-0182
+PASS valid instance flowers-0183
+PASS valid instance flowers-0184
+PASS valid instance flowers-0185
+PASS valid instance flowers-0186
+PASS valid instance flowers-0187
+PASS valid instance flowers-0188
+PASS valid instance flowers-0189
+PASS valid instance flowers-0190
+PASS valid instance flowers-0191
+PASS valid instance flowers-0192
+PASS valid instance flowers-0193
+PASS valid instance flowers-0194
+PASS valid instance flowers-0195
+PASS valid instance flowers-0196
+PASS valid instance flowers-0197
+PASS valid instance flowers-0198
+PASS valid instance flowers-0199
+PASS valid instance flowers-0200
+PASS valid instance flowers-0201
+PASS valid instance flowers-0202
+PASS valid instance flowers-0203
+PASS valid instance flowers-0204
+PASS valid instance flowers-0205
+PASS valid instance flowers-0206
+PASS valid instance flowers-0207
+PASS valid instance flowers-0208
+PASS valid instance flowers-0209
+PASS valid instance flowers-0210
+PASS valid instance flowers-0211
+PASS valid instance flowers-0212
+PASS valid instance flowers-0213
+PASS valid instance flowers-0214
+PASS stable unique placement IDs
+PASS in-bounds placement decorations-0001
+PASS in-bounds placement decorations-0002
+PASS in-bounds placement decorations-0003
+PASS in-bounds placement decorations-0004
+PASS in-bounds placement decorations-0005
+PASS in-bounds placement decorations-0006
+PASS in-bounds placement decorations-0007
+PASS in-bounds placement decorations-0008
+PASS in-bounds placement decorations-0009
+PASS in-bounds placement decorations-0010
+PASS in-bounds placement decorations-0011
+PASS in-bounds placement decorations-0012
+PASS in-bounds placement decorations-0013
+PASS in-bounds placement decorations-0014
+PASS in-bounds placement decorations-0015
+PASS in-bounds placement decorations-0016
+PASS in-bounds placement decorations-0017
+PASS in-bounds placement decorations-0018
+PASS in-bounds placement decorations-0019
+PASS in-bounds placement trees-0020
+PASS in-bounds placement trees-0021
+PASS in-bounds placement trees-0022
+PASS in-bounds placement trees-0023
+PASS in-bounds placement trees-0024
+PASS in-bounds placement trees-0025
+PASS in-bounds placement trees-0026
+PASS in-bounds placement trees-0027
+PASS in-bounds placement trees-0028
+PASS in-bounds placement trees-0029
+PASS in-bounds placement trees-0030
+PASS in-bounds placement trees-0031
+PASS in-bounds placement trees-0032
+PASS in-bounds placement trees-0033
+PASS in-bounds placement trees-0034
+PASS in-bounds placement trees-0035
+PASS in-bounds placement trees-0036
+PASS in-bounds placement trees-0037
+PASS in-bounds placement trees-0038
+PASS in-bounds placement trees-0039
+PASS in-bounds placement trees-0040
+PASS in-bounds placement trees-0041
+PASS in-bounds placement trees-0042
+PASS in-bounds placement trees-0043
+PASS in-bounds placement trees-0044
+PASS in-bounds placement trees-0045
+PASS in-bounds placement trees-0046
+PASS in-bounds placement trees-0047
+PASS in-bounds placement trees-0048
+PASS in-bounds placement trees-0049
+PASS in-bounds placement trees-0050
+PASS in-bounds placement decorations-0051
+PASS in-bounds placement decorations-0052
+PASS in-bounds placement decorations-0053
+PASS in-bounds placement decorations-0054
+PASS in-bounds placement decorations-0055
+PASS in-bounds placement decorations-0056
+PASS in-bounds placement farm-0057
+PASS in-bounds placement farm-0058
+PASS in-bounds placement farm-0059
+PASS in-bounds placement farm-0060
+PASS in-bounds placement farm-0061
+PASS in-bounds placement farm-0062
+PASS in-bounds placement farm-0063
+PASS in-bounds placement farm-0064
+PASS in-bounds placement farm-0065
+PASS in-bounds placement farm-0066
+PASS in-bounds placement farm-0067
+PASS in-bounds placement farm-0068
+PASS in-bounds placement farm-0069
+PASS in-bounds placement farm-0070
+PASS in-bounds placement farm-0071
+PASS in-bounds placement farm-0072
+PASS in-bounds placement farm-0073
+PASS in-bounds placement farm-0074
+PASS in-bounds placement farm-0075
+PASS in-bounds placement farm-0076
+PASS in-bounds placement farm-0077
+PASS in-bounds placement farm-0078
+PASS in-bounds placement farm-0079
+PASS in-bounds placement farm-0080
+PASS in-bounds placement farm-0081
+PASS in-bounds placement farm-0082
+PASS in-bounds placement farm-0083
+PASS in-bounds placement farm-0084
+PASS in-bounds placement farm-0085
+PASS in-bounds placement farm-0086
+PASS in-bounds placement farm-0087
+PASS in-bounds placement farm-0088
+PASS in-bounds placement farm-0089
+PASS in-bounds placement farm-0090
+PASS in-bounds placement farm-0091
+PASS in-bounds placement farm-0092
+PASS in-bounds placement farm-0093
+PASS in-bounds placement farm-0094
+PASS in-bounds placement farm-0095
+PASS in-bounds placement farm-0096
+PASS in-bounds placement farm-0097
+PASS in-bounds placement farm-0098
+PASS in-bounds placement farm-0099
+PASS in-bounds placement farm-0100
+PASS in-bounds placement farm-0101
+PASS in-bounds placement farm-0102
+PASS in-bounds placement farm-0103
+PASS in-bounds placement farm-0104
+PASS in-bounds placement farm-0105
+PASS in-bounds placement farm-0106
+PASS in-bounds placement farm-0107
+PASS in-bounds placement farm-0108
+PASS in-bounds placement farm-0109
+PASS in-bounds placement farm-0110
+PASS in-bounds placement farm-0111
+PASS in-bounds placement farm-0112
+PASS in-bounds placement farm-0113
+PASS in-bounds placement farm-0114
+PASS in-bounds placement farm-0115
+PASS in-bounds placement farm-0116
+PASS in-bounds placement farm-0117
+PASS in-bounds placement fences-0118
+PASS in-bounds placement fences-0119
+PASS in-bounds placement fences-0120
+PASS in-bounds placement fences-0121
+PASS in-bounds placement fences-0123
+PASS in-bounds placement fences-0124
+PASS in-bounds placement fences-0125
+PASS in-bounds placement fences-0126
+PASS in-bounds placement fences-0127
+PASS in-bounds placement fences-0128
+PASS in-bounds placement fences-0129
+PASS in-bounds placement fences-0130
+PASS in-bounds placement fences-0131
+PASS in-bounds placement fences-0132
+PASS in-bounds placement fences-0133
+PASS in-bounds placement fences-0134
+PASS in-bounds placement fences-0135
+PASS in-bounds placement fences-0136
+PASS in-bounds placement fences-0137
+PASS in-bounds placement fences-0138
+PASS in-bounds placement fences-0139
+PASS in-bounds placement fences-0142
+PASS in-bounds placement fences-0143
+PASS in-bounds placement fences-0144
+PASS in-bounds placement fences-0145
+PASS in-bounds placement fences-0146
+PASS in-bounds placement fences-0147
+PASS in-bounds placement fences-0148
+PASS in-bounds placement fences-0149
+PASS in-bounds placement flowers-0150
+PASS in-bounds placement flowers-0151
+PASS in-bounds placement flowers-0152
+PASS in-bounds placement flowers-0153
+PASS in-bounds placement flowers-0154
+PASS in-bounds placement flowers-0155
+PASS in-bounds placement flowers-0156
+PASS in-bounds placement flowers-0157
+PASS in-bounds placement flowers-0158
+PASS in-bounds placement flowers-0159
+PASS in-bounds placement flowers-0160
+PASS in-bounds placement flowers-0161
+PASS in-bounds placement flowers-0162
+PASS in-bounds placement flowers-0163
+PASS in-bounds placement flowers-0164
+PASS in-bounds placement flowers-0165
+PASS in-bounds placement flowers-0166
+PASS in-bounds placement flowers-0167
+PASS in-bounds placement flowers-0168
+PASS in-bounds placement flowers-0169
+PASS in-bounds placement flowers-0170
+PASS in-bounds placement flowers-0171
+PASS in-bounds placement flowers-0172
+PASS in-bounds placement flowers-0173
+PASS in-bounds placement flowers-0174
+PASS in-bounds placement flowers-0175
+PASS in-bounds placement flowers-0176
+PASS in-bounds placement flowers-0177
+PASS in-bounds placement flowers-0178
+PASS in-bounds placement flowers-0179
+PASS in-bounds placement flowers-0180
+PASS in-bounds placement flowers-0181
+PASS in-bounds placement flowers-0182
+PASS in-bounds placement flowers-0183
+PASS in-bounds placement flowers-0184
+PASS in-bounds placement flowers-0185
+PASS in-bounds placement flowers-0186
+PASS in-bounds placement flowers-0187
+PASS in-bounds placement flowers-0188
+PASS in-bounds placement flowers-0189
+PASS in-bounds placement flowers-0190
+PASS in-bounds placement flowers-0191
+PASS in-bounds placement flowers-0192
+PASS in-bounds placement flowers-0193
+PASS in-bounds placement flowers-0194
+PASS in-bounds placement flowers-0195
+PASS in-bounds placement flowers-0196
+PASS in-bounds placement flowers-0197
+PASS in-bounds placement flowers-0198
+PASS in-bounds placement flowers-0199
+PASS in-bounds placement flowers-0200
+PASS in-bounds placement flowers-0201
+PASS in-bounds placement flowers-0202
+PASS in-bounds placement flowers-0203
+PASS in-bounds placement flowers-0204
+PASS in-bounds placement flowers-0205
+PASS in-bounds placement flowers-0206
+PASS in-bounds placement flowers-0207
+PASS in-bounds placement flowers-0208
+PASS in-bounds placement flowers-0209
+PASS in-bounds placement flowers-0210
+PASS in-bounds placement flowers-0211
+PASS in-bounds placement flowers-0212
+PASS in-bounds placement flowers-0213
+PASS in-bounds placement flowers-0214
+PASS native v8 model
+PASS normalized ground material weights
+PASS terrain bake agrees with editable source model
+PASS bake map dimensions
+PASS native bake checksum grass-source-atlas.png
+PASS native bake checksum profile.rgba
+PASS native bake checksum water-packed.png
+PASS native bake checksum terrain.bin
+PASS native bake checksum rock-gray.png
+PASS native bake checksum brick.png
+PASS native bake checksum state.rgba
+PASS native bake checksum map.json
+PASS native bake checksum rock-warm.png
+PASS native bake checksum water.bin
+PASS native bake checksum contact.rgba
+PASS native bake checksum tops.rgba
+PASS native bake checksum water.rgba
+PASS native bake checksum shore.rgba
+PASS 00-terrain.png same canvas size
+PASS 00-terrain.png transparent layer with content
+PASS 01-water.png same canvas size
+PASS 01-water.png transparent layer with content
+PASS 02-trees.png same canvas size
+PASS 02-trees.png transparent layer with content
+PASS 03-decorations.png same canvas size
+PASS 03-decorations.png transparent layer with content
+PASS 04-farm.png same canvas size
+PASS 04-farm.png transparent layer with content
+PASS 05-fences.png same canvas size
+PASS 05-fences.png transparent layer with content
+PASS 06-flowers.png same canvas size
+PASS 06-flowers.png transparent layer with content
+PASS 07-bridges.png same canvas size
+PASS 07-bridges.png transparent layer with content
+PASS 08-stairs.png same canvas size
+PASS 08-stairs.png transparent layer with content
+PASS terrain, water and 7 object-layer PNGs
+PASS decorations and water visibly change actual GPU rendering
+PASS purple flower beds visible, not buried in terrain
+{"passed": 579, "failed": 0, "render": "Actual Godot Compatibility + Mesa llvmpipe", "AIArtCount": 49, "decorationIDs": 40, "layersPNG": 9, "placements": 211, "flattenedReferenceUsedAsBackground": false, "androidHardwareRun": false}

@@ -1,0 +1,15 @@
+{
+  "reference": "reference-tropical.jpg",
+  "decorationSheet": "tropical-decoration-ai.png",
+  "bridgeSheet": "bamboo-bridge-ai.png",
+  "appendedIconIDs": [
+    25,
+    40
+  ],
+  "appendedBridgeID": 5,
+  "keptOriginalIconIDs": [
+    1,
+    24
+  ],
+  "method": "AI reconstruction; grouping alpha components including detached lotus leaves; original RGBA preserved; terrain reconstructed separately"
+}

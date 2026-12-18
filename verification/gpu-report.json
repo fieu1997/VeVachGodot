@@ -1,0 +1,13 @@
+{
+	"androidHardwareRun": false,
+	"driver": "Godot Compatibility, Mesa llvmpipe",
+	"engine": "4.4.1-stable (official)",
+	"failed": 0,
+	"nativeWaterShaderLogic": true,
+	"passed": 7,
+	"screenshots": [
+		"wave-0300.png",
+		"wave-1200.png",
+		"gpu-plan.png"
+	]
+}

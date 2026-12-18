@@ -1,0 +1,94 @@
+--------- beginning of main
+10-12 16:03:24.148  1699  2993 D NetworkMonitor/NetworkAgentInfo [MOBILE (LTE) - 101]: PROBE_HTTP http://connectivitycheck.gstatic.com/generate_204 Probably not a portal: exception java.net.SocketTimeoutException: failed to connect to connectivitycheck.gstatic.com/2001:4860:4826:7800:: (port 80) from /fec0::643b:101a:14da:225b (port 53301) after 10000ms
+10-12 16:03:26.598  2266  2682 I Dialer  : VvmTaskExecutor - executing task com.android.voicemail.impl.ActivationTask@cabc1b3
+10-12 16:03:26.601  2266  2682 I Dialer  : PreOMigrationHandler - ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, [e2f7d48dd2b5ca523e7313cf4ba0f6ea830b6281], UserHandle{0} already migrated
+10-12 16:03:26.677  2266  2682 I Dialer  : VvmActivationTask - VVM content provider configured - vvm_type_cvvm
+10-12 16:03:26.679  2266  2682 I Dialer  : OmtpVvmCarrierCfgHlpr - OmtpEvent:CONFIG_ACTIVATING
+10-12 16:03:26.724  2266  2682 I Dialer  : TelephonyMangerCompat.setVisualVoicemailSmsFilterSettings - using TelephonyManager
+10-12 16:03:26.737  2266  2682 I Dialer  : TelephonyMangerCompat.sendVisualVoicemailSms - using TelephonyManager
+--------- beginning of system
+10-12 16:03:34.120  1699  2303 I ActivityManager: START u0 {flg=0x10000000 cmp=com.atlas.godoteditor/.MainActivity} from uid 2000
+10-12 16:03:34.225  1699  1970 W ActivityManager: Slow operation: 71ms so far, now at startProcess: returned from zygote!
+10-12 16:03:34.226  1699  1970 W ActivityManager: Slow operation: 72ms so far, now at startProcess: done updating battery stats
+10-12 16:03:34.226  1699  1970 W ActivityManager: Slow operation: 72ms so far, now at startProcess: building log message
+10-12 16:03:34.226  1699  1970 I ActivityManager: Start proc 3014:com.atlas.godoteditor/u0a65 for activity com.atlas.godoteditor/.MainActivity
+10-12 16:03:34.226  1699  1970 W ActivityManager: Slow operation: 72ms so far, now at startProcess: starting to update pids map
+10-12 16:03:34.226  1699  1970 W ActivityManager: Slow operation: 72ms so far, now at startProcess: done updating pids map
+10-12 16:03:34.226  1699  1970 W ActivityManager: Slow operation: 73ms so far, now at startProcess: done starting proc!
+10-12 16:03:34.240  3014  3014 I zygote64: Late-enabling -Xcheck:jni
+10-12 16:03:34.308  3014  3014 W zygote64: Unexpected CPU variant for X86 using defaults: x86_64
+10-12 16:03:34.421  1699  1715 W Looper  : Dispatch took 261ms on android.ui, h=Handler (com.android.server.am.ActivityManagerService$UiHandler) {e4a3fbb} cb=null msg=53
+10-12 16:03:34.503  1422  1422 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 3690496
+10-12 16:03:34.527  1699  2304 W ActivityManager: Slow operation: 102ms so far, now at attachApplicationLocked: after mServices.attachApplicationLocked
+10-12 16:03:34.823  2423  2518 D EGL_emulation: eglMakeCurrent: 0x7cdc88e3e3a0: ver 3 0 (tinfo 0x7cdc88e0d900)
+10-12 16:03:35.116  3014  3014 D GodotActivity: Starting intent Intent { flg=0x10000000 cmp=com.atlas.godoteditor/.MainActivity } with parameters null
+10-12 16:03:35.304  3014  3014 V GodotActivity: Creating new Godot fragment instance.
+10-12 16:03:35.709  3014  3014 V Godot   : OnCreate: GodotFragment{19bfabe} (ddd4a766-6906-4aad-a026-266f4f32da74 id=0x7f070033)
+10-12 16:03:35.710  3014  3014 V Godot   : Initializing Godot plugin registry
+10-12 16:03:35.714  3014  3014 I GodotPluginRegistry: Registering runtime plugin AndroidRuntime
+10-12 16:03:35.714  3014  3014 I GodotPluginRegistry: Registering runtime plugin AtlasFiles
+10-12 16:03:35.745  3014  3014 V Godot   : OnInitNativeLayer: GodotFragment{19bfabe} (ddd4a766-6906-4aad-a026-266f4f32da74 id=0x7f070033)
+10-12 16:03:35.795  3014  3014 V Godot   : Godot native layer initialization completed: true
+10-12 16:03:36.232  3014  3014 E godot   : ERROR: Cannot open resource pack 'editor.pck'.
+10-12 16:03:36.232  3014  3014 E godot   :    at: _setup (core/config/project_settings.cpp:577)
+10-12 16:03:36.234  3014  3014 I godot   : Error: Couldn't load project data at path ".". Is the .pck file missing?
+10-12 16:03:36.234  3014  3014 I godot   : If you've renamed the executable, the associated .pck file should also be renamed to match the executable's name (without the extension).
+10-12 16:03:36.500  1435  2084 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+10-12 16:03:36.508  3014  3031 D OpenGLRenderer: HWUI GL Pipeline
+10-12 16:03:36.584  3014  3014 E GodotFragment: Engine initialization failed
+10-12 16:03:36.584  3014  3014 E GodotFragment: java.lang.IllegalStateException: Unable to setup the Godot engine! Aborting...
+10-12 16:03:36.584  3014  3014 E GodotFragment: 	at org.godotengine.godot.Godot.onInitNativeLayer(Godot.kt:429)
+10-12 16:03:36.584  3014  3014 E GodotFragment: 	at org.godotengine.godot.GodotFragment.performEngineInitialization(GodotFragment.java:205)
+10-12 16:03:36.584  3014  3014 E GodotFragment: 	at org.godotengine.godot.GodotFragment.onCreate(GodotFragment.java:197)
+10-12 16:03:36.584  3014  3014 E GodotFragment: 	at androidx.fragment.app.Fragment.performCreate(Fragment.java:3095)
+10-12 16:03:36.584  3014  3014 E GodotFragment: 	at androidx.fragment.app.FragmentStateManager.create(FragmentStateManager.java:516)
+10-12 16:03:36.584  3014  3014 E GodotFragment: 	at androidx.fragment.app.FragmentStateManager.moveToExpectedState(FragmentStateManager.java:274)
+10-12 16:03:36.584  3014  3014 E GodotFragment: 	at androidx.fragment.app.FragmentManager.executeOpsTogether(FragmentManager.java:2103)
+10-12 16:03:36.584  3014  3014 E GodotFragment: 	at androidx.fragment.app.FragmentManager.removeRedundantOperationsAndExecute(FragmentManager.java:1998)
+10-12 16:03:36.584  3014  3014 E GodotFragment: 	at androidx.fragment.app.FragmentManager.execSingleAction(FragmentManager.java:1910)
+10-12 16:03:36.584  3014  3014 E GodotFragment: 	at androidx.fragment.app.BackStackRecord.commitNowAllowingStateLoss(BackStackRecord.java:323)
+10-12 16:03:36.584  3014  3014 E GodotFragment: 	at org.godotengine.godot.GodotActivity.onCreate(GodotActivity.kt:93)
+10-12 16:03:36.584  3014  3014 E GodotFragment: 	at android.app.Activity.performCreate(Activity.java:6975)
+10-12 16:03:36.584  3014  3014 E GodotFragment: 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1213)
+10-12 16:03:36.584  3014  3014 E GodotFragment: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:2770)
+10-12 16:03:36.584  3014  3014 E GodotFragment: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:2892)
+10-12 16:03:36.584  3014  3014 E GodotFragment: 	at android.app.ActivityThread.-wrap11(Unknown Source:0)
+10-12 16:03:36.584  3014  3014 E GodotFragment: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1593)
+10-12 16:03:36.584  3014  3014 E GodotFragment: 	at android.os.Handler.dispatchMessage(Handler.java:105)
+10-12 16:03:36.584  3014  3014 E GodotFragment: 	at android.os.Looper.loop(Looper.java:164)
+10-12 16:03:36.584  3014  3014 E GodotFragment: 	at android.app.ActivityThread.main(ActivityThread.java:6541)
+10-12 16:03:36.584  3014  3014 E GodotFragment: 	at java.lang.reflect.Method.invoke(Native Method)
+10-12 16:03:36.584  3014  3014 E GodotFragment: 	at com.android.internal.os.Zygote$MethodAndArgsCaller.run(Zygote.java:240)
+10-12 16:03:36.584  3014  3014 E GodotFragment: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:767)
+10-12 16:03:36.906  3014  3014 I Choreographer: Skipped 115 frames!  The application may be doing too much work on its main thread.
+10-12 16:03:37.118  1422  1422 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1572864
+10-12 16:03:37.123  1422  1422 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1572864
+10-12 16:03:37.130  3014  3031 D         : HostConnection::get() New Host Connection established 0x7cdc785d4380, tid 3031
+10-12 16:03:37.144  1422  1422 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1572864
+10-12 16:03:37.243  3014  3031 I OpenGLRenderer: Initialized EGL, version 1.4
+10-12 16:03:37.244  3014  3031 D OpenGLRenderer: Swap behavior 1
+10-12 16:03:37.248  3014  3031 D EGL_emulation: eglCreateContext: 0x7cdc785e37a0: maj 3 min 0 rcv 3
+10-12 16:03:37.252  3014  3031 D EGL_emulation: eglMakeCurrent: 0x7cdc785e37a0: ver 3 0 (tinfo 0x7cdc784d3a60)
+10-12 16:03:37.322  1435  1435 D SurfaceFlinger: duplicate layer name: changing com.atlas.godoteditor/com.atlas.godoteditor.MainActivity to com.atlas.godoteditor/com.atlas.godoteditor.MainActivity#1
+10-12 16:03:37.359  1422  1422 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1081344
+10-12 16:03:37.377  1422  1422 I chatty  : uid=1000(system) allocator@2.0-s identical 1 line
+10-12 16:03:37.380  1422  1422 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1081344
+10-12 16:03:37.474  1435  1435 D SurfaceFlinger: duplicate layer name: changing com.atlas.godoteditor/com.atlas.godoteditor.MainActivity to com.atlas.godoteditor/com.atlas.godoteditor.MainActivity#2
+10-12 16:03:37.518  3014  3019 I zygote64: Do partial code cache collection, code=19KB, data=28KB
+10-12 16:03:37.519  3014  3019 I zygote64: After code cache collection, code=19KB, data=28KB
+10-12 16:03:37.519  3014  3019 I zygote64: Increasing code cache capacity to 128KB
+10-12 16:03:37.571  1422  1422 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 3690496
+10-12 16:03:37.587  1422  1422 I chatty  : uid=1000(system) allocator@2.0-s identical 1 line
+10-12 16:03:37.595  1422  1422 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 3690496
+10-12 16:03:37.675  3014  3014 I Choreographer: Skipped 43 frames!  The application may be doing too much work on its main thread.
+10-12 16:03:37.697  3014  3031 D EGL_emulation: eglMakeCurrent: 0x7cdc785e37a0: ver 3 0 (tinfo 0x7cdc784d3a60)
+10-12 16:03:37.765  1699  1840 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+10-12 16:03:38.124  3014  3031 I chatty  : uid=10065(u0_a65) RenderThread identical 1 line
+10-12 16:03:38.201  3014  3031 D EGL_emulation: eglMakeCurrent: 0x7cdc785e37a0: ver 3 0 (tinfo 0x7cdc784d3a60)
+10-12 16:03:38.239  3014  3014 I Choreographer: Skipped 32 frames!  The application may be doing too much work on its main thread.
+10-12 16:03:38.258  3014  3031 D EGL_emulation: eglMakeCurrent: 0x7cdc785e37a0: ver 3 0 (tinfo 0x7cdc784d3a60)
+10-12 16:03:38.302  1699  1721 I ActivityManager: Displayed com.atlas.godoteditor/.MainActivity: +4s98ms
+10-12 16:03:38.352  3014  3031 D EGL_emulation: eglMakeCurrent: 0x7cdc785e37a0: ver 3 0 (tinfo 0x7cdc784d3a60)
+10-12 16:03:38.868  3014  3031 I chatty  : uid=10065(u0_a65) RenderThread identical 8 lines
+10-12 16:03:38.910  3014  3031 D EGL_emulation: eglMakeCurrent: 0x7cdc785e37a0: ver 3 0 (tinfo 0x7cdc784d3a60)
+10-12 16:03:42.464  3014  3035 D ProfileInstaller: Installing profile for com.atlas.godoteditor

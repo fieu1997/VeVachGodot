@@ -1,0 +1,31 @@
+Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org
+
+PASS Layered village loads
+PASS Real terrain model dimensions
+PASS Shared catalog preserves original art IDs
+PASS Decoration, farm, fence, flower, bridge and stair nodes separate
+PASS All retained decoration placements create actual sprites
+PASS Repeated props reuse shared textures
+PASS Tree grows above its ground anchor
+PASS Crop beds lie on the ground
+PASS Individual layer visibility
+PASS Water is separately controlled
+PASS Bridge style 1 repeats middle at fixed width
+PASS Bridge style 1 keeps cap pixels
+PASS Bridge style 2 repeats middle at fixed width
+PASS Bridge style 2 keeps cap pixels
+PASS Bridge style 3 repeats middle at fixed width
+PASS Bridge style 3 keeps cap pixels
+PASS Bridge style 4 repeats middle at fixed width
+PASS Bridge style 4 keeps cap pixels
+PASS Bridge endpoints support vertical spans
+PASS Vertical deck reaches requested endpoint
+PASS Bad asset ID rejected before replacing map
+PASS Bridge deck has real collision
+PASS Staircase has sloped collision hull
+PASS Bridge walk-height query
+PASS Stair height interpolates between levels
+PASS Physics ray lands on bridge above the river
+PASS Physics ray lands on stair ramp
+PASS Wall corridor cleared below stairs
+{"checks":"Godot runtime, native terrain, layers, shared textures, modular bridge pixels and physics","engine":"4.4.1-stable (official)","failed":0,"passed":28}

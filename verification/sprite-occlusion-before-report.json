@@ -1,0 +1,19 @@
+{
+  "actualGPU": true,
+  "canopies": [
+    {
+      "canopyPixels": 16850,
+      "passed": false,
+      "tree": "tropical-trees-0116",
+      "visibleRatio": 0.724688427299703
+    },
+    {
+      "canopyPixels": 16194,
+      "passed": false,
+      "tree": "tropical-trees-0117",
+      "visibleRatio": 0.660121032481166
+    }
+  ],
+  "failed": 2,
+  "passed": 0
+}

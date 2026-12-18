@@ -1,0 +1,10 @@
+Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:360)
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+ERROR: Banyan 1 canopy hidden: 0.725
+   at: push_error (core/variant/variant_utility.cpp:1098)
+ERROR: Banyan 2 canopy hidden: 0.660
+   at: push_error (core/variant/variant_utility.cpp:1098)
+{"actualGPU":true,"canopies":[{"canopyPixels":16850,"passed":false,"tree":"tropical-trees-0116","visibleRatio":0.724688427299703},{"canopyPixels":16194,"passed":false,"tree":"tropical-trees-0117","visibleRatio":0.660121032481166}],"failed":2,"passed":0}

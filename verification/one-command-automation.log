@@ -1,0 +1,148 @@
+{"map": "maps/village_alt", "seed": 863, "objects": 214, "icons": 24, "bridges": 4, "stairs": 4, "terrainVersion": 8}
+Baked native terrain 1280x720 -> /workspace/VeVachGodot/maps/village_alt/terrain.zip
+Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org
+
+first_scan_filesystem: begin: Project initialization steps: 5
+	first_scan_filesystem: step 0: Scanning file structure...
+	first_scan_filesystem: step 1: Loading global class names...
+	first_scan_filesystem: step 2: Verifying GDExtensions...
+	first_scan_filesystem: step 3: Creating autoload scripts...
+	first_scan_filesystem: step 4: Initializing plugins...
+	first_scan_filesystem: step 5: Starting file scan...
+first_scan_filesystem: end
+_update_scan_actions: begin: Scanning actions... steps: 79
+	_update_scan_actions: step 0: left.png
+	_update_scan_actions: step 1: middle.png
+	_update_scan_actions: step 2: right.png
+	_update_scan_actions: step 3: left.png
+	_update_scan_actions: step 4: middle.png
+	_update_scan_actions: step 5: right.png
+	_update_scan_actions: step 6: left.png
+	_update_scan_actions: step 7: middle.png
+	_update_scan_actions: step 8: right.png
+	_update_scan_actions: step 9: left.png
+	_update_scan_actions: step 10: middle.png
+	_update_scan_actions: step 11: right.png
+	_update_scan_actions: step 12: 1.png
+	_update_scan_actions: step 13: 2.png
+	_update_scan_actions: step 14: 3.png
+	_update_scan_actions: step 15: 4.png
+	_update_scan_actions: step 16: 1.png
+	_update_scan_actions: step 17: 2.png
+	_update_scan_actions: step 18: 3.png
+	_update_scan_actions: step 19: 4.png
+	_update_scan_actions: step 20: 5.png
+	_update_scan_actions: step 21: 6.png
+	_update_scan_actions: step 22: 7.png
+	_update_scan_actions: step 23: 8.png
+	_update_scan_actions: step 24: 9.png
+	_update_scan_actions: step 25: 10.png
+	_update_scan_actions: step 26: 11.png
+	_update_scan_actions: step 27: 12.png
+	_update_scan_actions: step 28: 13.png
+	_update_scan_actions: step 29: 14.png
+	_update_scan_actions: step 30: 15.png
+	_update_scan_actions: step 31: 16.png
+	_update_scan_actions: step 32: 17.png
+	_update_scan_actions: step 33: 18.png
+	_update_scan_actions: step 34: 19.png
+	_update_scan_actions: step 35: 20.png
+	_update_scan_actions: step 36: 21.png
+	_update_scan_actions: step 37: 22.png
+	_update_scan_actions: step 38: 23.png
+	_update_scan_actions: step 39: 24.png
+	_update_scan_actions: step 40: 1.png
+	_update_scan_actions: step 41: 2.png
+	_update_scan_actions: step 42: 3.png
+	_update_scan_actions: step 43: 4.png
+	_update_scan_actions: step 44: bridge-reference.png
+	_update_scan_actions: step 45: stairs-reference.png
+	_update_scan_actions: step 46: 00-terrain.png
+	_update_scan_actions: step 47: 01-water.png
+	_update_scan_actions: step 48: 02-trees.png
+	_update_scan_actions: step 49: 03-decorations.png
+	_update_scan_actions: step 50: 04-farm.png
+	_update_scan_actions: step 51: 05-fences.png
+	_update_scan_actions: step 52: 06-flowers.png
+	_update_scan_actions: step 53: 07-bridges.png
+	_update_scan_actions: step 54: 08-stairs.png
+	_update_scan_actions: step 55: preview.png
+	_update_scan_actions: step 56: 00-terrain.png
+	_update_scan_actions: step 57: 01-water.png
+	_update_scan_actions: step 58: 02-trees.png
+	_update_scan_actions: step 59: 03-decorations.png
+	_update_scan_actions: step 60: 04-farm.png
+	_update_scan_actions: step 61: 05-fences.png
+	_update_scan_actions: step 62: 06-flowers.png
+	_update_scan_actions: step 63: 07-bridges.png
+	_update_scan_actions: step 64: 08-stairs.png
+	_update_scan_actions: step 65: cliff-height.png
+	_update_scan_actions: step 66: grass-mask.png
+	_update_scan_actions: step 67: preview.png
+	_update_scan_actions: step 68: road-mask.png
+	_update_scan_actions: step 69: sand-mask.png
+	_update_scan_actions: step 70: water-mask.png
+	_update_scan_actions: step 71: gpu-plan.png
+	_update_scan_actions: step 72: icon-index.png
+	_update_scan_actions: step 73: village-decoration-only.png
+	_update_scan_actions: step 74: village-full.png
+	_update_scan_actions: step 75: village-terrain-only.png
+	_update_scan_actions: step 76: village-terrain-water-bridge.png
+	_update_scan_actions: step 77: wave-0300.png
+	_update_scan_actions: step 78: wave-1200.png
+_update_scan_actions: end
+reimport: begin: (Re)Importing Assets steps: 19
+	reimport: step 0: Preparing files to reimport...
+	reimport: step 1: Preparing files to reimport...
+	reimport: step 2: Preparing files to reimport...
+	reimport: step 3: Preparing files to reimport...
+	reimport: step 4: Preparing files to reimport...
+	reimport: step 5: Preparing files to reimport...
+	reimport: step 6: Preparing files to reimport...
+	reimport: step 7: Preparing files to reimport...
+	reimport: step 8: Preparing files to reimport...
+	reimport: step 9: Preparing files to reimport...
+	reimport: step 10: Preparing files to reimport...
+	reimport: step 11: Preparing files to reimport...
+	reimport: step 12: Preparing files to reimport...
+	reimport: step 13: Preparing files to reimport...
+	reimport: step 14: Preparing files to reimport...
+	reimport: step 15: Preparing files to reimport...
+	reimport: step 16: Preparing files to reimport...
+	reimport: step 17: Preparing files to reimport...
+	reimport: step 18: Preparing files to reimport...
+	reimport: step 0: Executing pre-reimport operations...
+	reimport: step 0: wave-1200.png
+	reimport: step 1: wave-0300.png
+	reimport: step 2: village-terrain-water-bridge.png
+	reimport: step 3: village-full.png
+	reimport: step 4: gpu-plan.png
+	reimport: step 5: preview.png
+	reimport: step 6: 08-stairs.png
+	reimport: step 7: 07-bridges.png
+	reimport: step 8: 06-flowers.png
+	reimport: step 9: 05-fences.png
+	reimport: step 10: 04-farm.png
+	reimport: step 11: 03-decorations.png
+	reimport: step 12: 02-trees.png
+	reimport: step 13: 01-water.png
+	reimport: step 14: 00-terrain.png
+	reimport: step 15: preview.png
+	reimport: step 16: 01-water.png
+	reimport: step 17: stairs-reference.png
+	reimport: step 18: bridge-reference.png
+	reimport: step 19: Finalizing Asset Import...
+reimport: end
+reimport: begin: (Re)Importing Assets steps: 19
+	reimport: step 0: Executing post-reimport operations...
+reimport: end
+loading_editor_layout: begin: Loading editor steps: 5
+	loading_editor_layout: step 0: Loading editor layout...
+loading_editor_layout: end
+Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:360)
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+Ready: /workspace/VeVachGodot/maps/village_alt/layout.json
+Rendered layered PNGs and preview into /workspace/VeVachGodot/maps/village_alt
